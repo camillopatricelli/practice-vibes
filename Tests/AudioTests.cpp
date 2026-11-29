@@ -2310,11 +2310,14 @@ static void testLibrary()
         check (t != nullptr && t->folder.isDirectory() && t->folder.getChildFile ("topic.xml").existsAsFile(),
                "topic created with its folder and topic.xml");
         check (t != nullptr && ! t->folder.getFileName().containsAnyOf (":/?"), "folder name is a legal file name");
+        const auto firstId = t != nullptr ? t->id : juce::String();
 
+        // By id: both topics may get the same creation time (fast file systems), so the list order can't tell them apart.
         auto* t2 = lib.createTopic ("Autumn Leaves: solo / chords?");
-        check (t2 != nullptr && t2->folder != lib.findTopic (lib.getTopics().back().id)->folder, "same title -> separate folder");
+        check (t2 != nullptr && lib.findTopic (firstId) != nullptr && t2->folder != lib.findTopic (firstId)->folder,
+               "same title -> separate folder");
 
-        t = lib.findTopic (lib.getTopics().back().id);   // oldest = first one created
+        t = lib.findTopic (firstId);   // the first one created
         t->description = "Line 1\nLine 2 <with> & \"quotes\"";
         t->tags = parseTags ("jazz, standards");
         check (lib.saveTopic (*t), "save topic");
