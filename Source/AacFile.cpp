@@ -4,6 +4,7 @@
 
 #include "AacFile.h"
 #include "MediaFoundationAudio.h"
+#include "FfmpegAudio.h"
 
 namespace pv::AacFile
 {
@@ -119,6 +120,15 @@ static juce::Result writeNative (const juce::File& file, const juce::AudioBuffer
         return juce::Result::fail ("encoding failed (error " + juce::String ((int) (status != noErr ? status : closed)) + ")");
 
     return juce::Result::ok();
+}
+
+#elif JUCE_LINUX || JUCE_BSD
+
+bool isAvailable()      { return FfmpegAudio::isAvailable(); }
+
+static juce::Result writeNative (const juce::File& file, const juce::AudioBuffer<float>& audio, double rate, int kbps)
+{
+    return FfmpegAudio::writeAacFile (file, audio, rate, kbps);
 }
 
 #else

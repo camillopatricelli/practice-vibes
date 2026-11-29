@@ -1,6 +1,7 @@
 #include "PlayerProcessor.h"
 #include "AacFile.h"
 #include "MediaFoundationAudio.h"
+#include "FfmpegAudio.h"
 #include "Localisation.h"
 
 namespace pv
@@ -68,12 +69,20 @@ namespace
         const auto name = juce::URL::removeEscapeChars (url.getFileName());
         const auto extension = juce::File::createFileWithoutCheckingPath (name).getFileExtension().toLowerCase();
 
-        // AAC / M4A on Windows: JUCE can't decode it, so use Media Foundation.
-        if (MediaFoundationAudio::handlesExtension (extension) && url.isLocalFile())
+        // AAC / M4A on Windows and Linux: JUCE can't decode it, so use Media Foundation (Windows) or ffmpeg (Linux).
+        const bool mediaFoundation = MediaFoundationAudio::handlesExtension (extension);
+
+        if ((mediaFoundation || FfmpegAudio::handlesExtension (extension)) && url.isLocalFile())
         {
             auto song = std::make_shared<LoadedSong>();
             song->name = name;
-            const auto result = MediaFoundationAudio::decodeFile (url.getLocalFile(), song->audio, song->sampleRate);
+            const juce::File file = url.getLocalFile();
+            juce::Result result = juce::Result::ok();
+
+            if (mediaFoundation)
+                result = MediaFoundationAudio::decodeFile (file, song->audio, song->sampleRate);
+            else
+                result = FfmpegAudio::decodeFile (file, song->audio, song->sampleRate);
 
             if (result.failed())
             {

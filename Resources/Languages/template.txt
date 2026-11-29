@@ -293,11 +293,11 @@ countries: (two-letter language code, e.g. it)
 "MIDI inputs: {names}" = "MIDI inputs: {names}"
 // Source/FootswitchPanel.h:35
 "Default actions" = "Default actions"
-// Source/FretboardPanel.cpp:148
+// Source/FretboardPanel.cpp:158
 "The Fretboard page needs Microsoft WebView2, which isn't installed on this computer." = "The Fretboard page needs Microsoft WebView2, which isn't installed on this computer."
-// Source/FretboardPanel.cpp:149
+// Source/FretboardPanel.cpp:159
 "It is free from Microsoft: install it, then restart Practice Vibes." = "It is free from Microsoft: install it, then restart Practice Vibes."
-// Source/FretboardPanel.cpp:153
+// Source/FretboardPanel.cpp:163
 "Get WebView2" = "Get WebView2"
 // Source/LatencyCalibrator.h:55
 "too few hits ({count})" = "too few hits ({count})"
@@ -349,305 +349,307 @@ countries: (two-letter language code, e.g. it)
 "Google document" = "Google document"
 // Source/LibraryPanel.cpp:24
 "date format::%d %b %Y" = "%d %b %Y"
-// Source/LibraryPanel.cpp:70
+// Source/LibraryPanel.cpp:74
 "Goal" = "Goal"
-// Source/LibraryPanel.cpp:71
+// Source/LibraryPanel.cpp:75
 "Target tempo" = "Target tempo"
-// Source/LibraryPanel.cpp:72
+// Source/LibraryPanel.cpp:76
 "Minutes a day" = "Minutes a day"
-// Source/LibraryPanel.cpp:73
+// Source/LibraryPanel.cpp:77
 "Next lesson" = "Next lesson"
-// Source/LibraryPanel.cpp:78
-"e.g. Bars 1-16 clean, then the solo" = "e.g. Bars 1-16 clean, then the solo"
 // Source/LibraryPanel.cpp:82
-"bpm (optional)" = "bpm (optional)"
+"e.g. Bars 1-16 clean, then the solo" = "e.g. Bars 1-16 clean, then the solo"
 // Source/LibraryPanel.cpp:86
+"bpm (optional)" = "bpm (optional)"
+// Source/LibraryPanel.cpp:90
 "optional" = "optional"
-// Source/LibraryPanel.cpp:98
+// Source/LibraryPanel.cpp:102
 "None" = "None"
-// Source/LibraryPanel.cpp:106
+// Source/LibraryPanel.cpp:110
 "Today" = "Today"
-// Source/LibraryPanel.cpp:106
+// Source/LibraryPanel.cpp:110
 "Tomorrow" = "Tomorrow"
-// Source/LibraryPanel.cpp:170
+// Source/LibraryPanel.cpp:174
 "No assignment" = "No assignment"
-// Source/LibraryPanel.cpp:185
+// Source/LibraryPanel.cpp:189
 "A group gets one topic in one go (Share > To). Members are first names or nicknames, separated by commas, as in the Student boxes. Groups stay on your devices: never sent to anyone." = "A group gets one topic in one go (Share > To). Members are first names or nicknames, separated by commas, as in the Student boxes. Groups stay on your devices: never sent to anyone."
-// Source/LibraryPanel.cpp:193
+// Source/LibraryPanel.cpp:197
 "Your students: {names}" = "Your students: {names}"
-// Source/LibraryPanel.cpp:216
+// Source/LibraryPanel.cpp:220
 "Group" = "Group"
-// Source/LibraryPanel.cpp:294
+// Source/LibraryPanel.cpp:298
 "Group name" = "Group name"
-// Source/LibraryPanel.cpp:300
-"Members, e.g. Anna, Marco, Luca" = "Members, e.g. Anna, Marco, Luca"
 // Source/LibraryPanel.cpp:304
+"Members, e.g. Anna, Marco, Luca" = "Members, e.g. Anna, Marco, Luca"
+// Source/LibraryPanel.cpp:308
 "Remove" = "Remove"
-// Source/LibraryPanel.cpp:305
+// Source/LibraryPanel.cpp:309
 "Removes the group (its members' topics stay)" = "Removes the group (its members' topics stay)"
-// Source/LibraryPanel.cpp:326
+// Source/LibraryPanel.cpp:330
 "+ Add group" = "+ Add group"
-// Source/LibraryPanel.cpp:344
+// Source/LibraryPanel.cpp:348
 "Each member has their own file. Tap Share... on a row and send it to that member (their chat, mail or AirDrop), then the next one." = "Each member has their own file. Tap Share... on a row and send it to that member (their chat, mail or AirDrop), then the next one."
-// Source/LibraryPanel.cpp:356
+// Source/LibraryPanel.cpp:360
 "Share..." = "Share..."
-// Source/LibraryPanel.cpp:392
+// Source/LibraryPanel.cpp:396
 "Shared - again?" = "Shared - again?"
-// Source/LibraryPanel.cpp:403
+// Source/LibraryPanel.cpp:407
 "Done" = "Done"
-// Source/LibraryPanel.cpp:415
+// Source/LibraryPanel.cpp:419
 "Topic title" = "Topic title"
-// Source/LibraryPanel.cpp:423
+// Source/LibraryPanel.cpp:427
 "Tags, separated by commas (e.g. technique, jazz, lesson)" = "Tags, separated by commas (e.g. technique, jazz, lesson)"
-// Source/LibraryPanel.cpp:443
+// Source/LibraryPanel.cpp:447
 "Student" = "Student"
-// Source/LibraryPanel.cpp:444
+// Source/LibraryPanel.cpp:448
 "Who this topic is for: a first name or nickname. Groups topics by student (Tags menu). Stays on your devices: never sent with the topic" = "Who this topic is for: a first name or nickname. Groups topics by student (Tags menu). Stays on your devices: never sent with the topic"
-// Source/LibraryPanel.cpp:455
+// Source/LibraryPanel.cpp:459
 "Goal, target tempo, minutes a day and the next lesson: they go along when you share the topic, and show on the student's Today tab" = "Goal, target tempo, minutes a day and the next lesson: they go along when you share the topic, and show on the student's Today tab"
-// Source/LibraryPanel.cpp:473
+// Source/LibraryPanel.cpp:477
 "Make this the topic you're practising, and bring back the song, loop, speed and tempo you used last time" = "Make this the topic you're practising, and bring back the song, loop, speed and tempo you used last time"
-// Source/LibraryPanel.cpp:478
-"Send this topic to a teacher, a student or a bandmate as one .pvtopic file: you choose which files go in" = "Send this topic to a teacher, a student or a bandmate as one .pvtopic file: you choose which files go in"
 // Source/LibraryPanel.cpp:482
+"Send this topic to a teacher, a student or a bandmate as one .pvtopic file: you choose which files go in" = "Send this topic to a teacher, a student or a bandmate as one .pvtopic file: you choose which files go in"
+// Source/LibraryPanel.cpp:486
 "Tempo, song speed and minutes over the weeks, and every session" = "Tempo, song speed and minutes over the weeks, and every session"
-// Source/LibraryPanel.cpp:485
-"Topics in the rotation are listed on the Today tab, most neglected first" = "Topics in the rotation are listed on the Today tab, most neglected first"
 // Source/LibraryPanel.cpp:489
+"Topics in the rotation are listed on the Today tab, most neglected first" = "Topics in the rotation are listed on the Today tab, most neglected first"
+// Source/LibraryPanel.cpp:493
 "For ear training, theory...: while you practise this topic the time is counted on the clock (with Pause on the Today tab) instead of from your instrument input" = "For ear training, theory...: while you practise this topic the time is counted on the clock (with Pause on the Today tab) instead of from your instrument input"
-// Source/LibraryPanel.cpp:494
+// Source/LibraryPanel.cpp:498
 "Notes" = "Notes"
-// Source/LibraryPanel.cpp:495
+// Source/LibraryPanel.cpp:499
 "These notes travel with the topic when you share it" = "These notes travel with the topic when you share it"
-// Source/LibraryPanel.cpp:496
+// Source/LibraryPanel.cpp:500
 "Private notes" = "Private notes"
-// Source/LibraryPanel.cpp:497
+// Source/LibraryPanel.cpp:501
 "Only for you: never included when you share the topic" = "Only for you: never included when you share the topic"
-// Source/LibraryPanel.cpp:502
+// Source/LibraryPanel.cpp:506
 "Only for you: never shared" = "Only for you: never shared"
-// Source/LibraryPanel.cpp:511
+// Source/LibraryPanel.cpp:515
 "What to practise, how, lesson notes..." = "What to practise, how, lesson notes..."
-// Source/LibraryPanel.cpp:520
-"Shows each copy's title and when it was saved; the ones you don't keep go to the bin" = "Shows each copy's title and when it was saved; the ones you don't keep go to the bin"
 // Source/LibraryPanel.cpp:524
-"Resources" = "Resources"
+"Shows each copy's title and when it was saved; the ones you don't keep go to the bin" = "Shows each copy's title and when it was saved; the ones you don't keep go to the bin"
 // Source/LibraryPanel.cpp:528
-"Copies documents, images or audio files into this topic's folder" = "Copies documents, images or audio files into this topic's folder"
-// Source/LibraryPanel.cpp:530
-"Copies documents, images or audio files into this topic's folder (you can also drop files here)" = "Copies documents, images or audio files into this topic's folder (you can also drop files here)"
+"Resources" = "Resources"
 // Source/LibraryPanel.cpp:532
-"YouTube video, Google document or any web page" = "YouTube video, Google document or any web page"
+"Copies documents, images or audio files into this topic's folder" = "Copies documents, images or audio files into this topic's folder"
+// Source/LibraryPanel.cpp:534
+"Copies documents, images or audio files into this topic's folder (you can also drop files here)" = "Copies documents, images or audio files into this topic's folder (you can also drop files here)"
 // Source/LibraryPanel.cpp:536
+"YouTube video, Google document or any web page" = "YouTube video, Google document or any web page"
+// Source/LibraryPanel.cpp:540
 "No resources yet: add documents, audio files or links." = "No resources yet: add documents, audio files or links."
-// Source/LibraryPanel.cpp:564
-"Created {date}" = "Created {date}"
-// Source/LibraryPanel.cpp:566
-"Sent {date}" = "Sent {date}"
-// Source/LibraryPanel.cpp:567
-"received {date}" = "received {date}"
 // Source/LibraryPanel.cpp:568
+"Created {date}" = "Created {date}"
+// Source/LibraryPanel.cpp:570
+"Sent {date}" = "Sent {date}"
+// Source/LibraryPanel.cpp:571
+"received {date}" = "received {date}"
+// Source/LibraryPanel.cpp:572
 "Received {date}" = "Received {date}"
-// Source/LibraryPanel.cpp:581
+// Source/LibraryPanel.cpp:585
 "No assignment yet" = "No assignment yet"
-// Source/LibraryPanel.cpp:582
+// Source/LibraryPanel.cpp:586
 "Assignment: {details}" = "Assignment: {details}"
-// Source/LibraryPanel.cpp:589
+// Source/LibraryPanel.cpp:593
 "In the group {name}" = "In the group {name}"
-// Source/LibraryPanel.cpp:601
+// Source/LibraryPanel.cpp:605
 "Student's practice (sent {date}): {summary}" = "Student's practice (sent {date}): {summary}"
-// Source/LibraryPanel.cpp:608
+// Source/LibraryPanel.cpp:612
 "The cloud sync made an extra copy of this topic's file ({files}). Choose which version to keep.|The cloud sync made extra copies of this topic's file ({files}). Choose which version to keep." = "The cloud sync made an extra copy of this topic's file ({files}). Choose which version to keep.|The cloud sync made extra copies of this topic's file ({files}). Choose which version to keep."
-// Source/LibraryPanel.cpp:807
+// Source/LibraryPanel.cpp:811
 "Add files..." = "Add files..."
-// Source/LibraryPanel.cpp:807
+// Source/LibraryPanel.cpp:811
 "Add link..." = "Add link..."
-// Source/LibraryPanel.cpp:807
+// Source/LibraryPanel.cpp:811
 "Delete topic" = "Delete topic"
-// Source/LibraryPanel.cpp:808
+// Source/LibraryPanel.cpp:812
 "Assignment..." = "Assignment..."
-// Source/LibraryPanel.cpp:808
+// Source/LibraryPanel.cpp:812
 "Choose version..." = "Choose version..."
-// Source/LibraryPanel.cpp:808
+// Source/LibraryPanel.cpp:812
 "History" = "History"
-// Source/LibraryPanel.cpp:808
+// Source/LibraryPanel.cpp:812
 "Practise" = "Practise"
-// Source/LibraryPanel.cpp:809
+// Source/LibraryPanel.cpp:813
 "In practice rotation" = "In practice rotation"
-// Source/LibraryPanel.cpp:809
+// Source/LibraryPanel.cpp:813
 "Timed without playing" = "Timed without playing"
-// Source/LibraryPanel.cpp:823
+// Source/LibraryPanel.cpp:827
 "Inbox" = "Inbox"
-// Source/LibraryPanel.cpp:824
+// Source/LibraryPanel.cpp:828
 "Files placed directly in the library folder (for example from another device). Move each one into a topic." = "Files placed directly in the library folder (for example from another device). Move each one into a topic."
-// Source/LibraryPanel.cpp:843
+// Source/LibraryPanel.cpp:847
 "Move to topic..." = "Move to topic..."
-// Source/LibraryPanel.cpp:918
+// Source/LibraryPanel.cpp:922
 "Open in Safari / app" = "Open in Safari / app"
-// Source/LibraryPanel.cpp:920
+// Source/LibraryPanel.cpp:924
 "Open outside the app" = "Open outside the app"
-// Source/LibraryPanel.cpp:932
-"Where should Practice Vibes keep your topics?" = "Where should Practice Vibes keep your topics?"
-// Source/LibraryPanel.cpp:934
-"Keep them on this iPad, or pick a folder in iCloud Drive to share the same topics with your other devices (on a Windows PC: install iCloud for Windows)." = "Keep them on this iPad, or pick a folder in iCloud Drive to share the same topics with your other devices (on a Windows PC: install iCloud for Windows)."
 // Source/LibraryPanel.cpp:936
-"iCloud Drive is the only cloud drive that can keep topics in sync with an iPad or iPhone." = "iCloud Drive is the only cloud drive that can keep topics in sync with an iPad or iPhone."
+"Where should Practice Vibes keep your topics?" = "Where should Practice Vibes keep your topics?"
 // Source/LibraryPanel.cpp:938
-"Pick a folder on this computer, or one inside a cloud drive (OneDrive, Google Drive, Dropbox, iCloud Drive) to share the same topics with your other computers." = "Pick a folder on this computer, or one inside a cloud drive (OneDrive, Google Drive, Dropbox, iCloud Drive) to share the same topics with your other computers."
+"Keep them on this iPad, or pick a folder in iCloud Drive to share the same topics with your other devices (on a Windows PC: install iCloud for Windows)." = "Keep them on this iPad, or pick a folder in iCloud Drive to share the same topics with your other devices (on a Windows PC: install iCloud for Windows)."
 // Source/LibraryPanel.cpp:940
+"iCloud Drive is the only cloud drive that can keep topics in sync with an iPad or iPhone." = "iCloud Drive is the only cloud drive that can keep topics in sync with an iPad or iPhone."
+// Source/LibraryPanel.cpp:942
+"Pick a folder on this computer, or one inside a cloud drive (OneDrive, Google Drive, Dropbox, iCloud Drive) to share the same topics with your other computers." = "Pick a folder on this computer, or one inside a cloud drive (OneDrive, Google Drive, Dropbox, iCloud Drive) to share the same topics with your other computers."
+// Source/LibraryPanel.cpp:944
 "To share them with an iPad or iPhone too, use iCloud Drive (install iCloud for Windows): it is the only cloud drive iPadOS lets apps use for a whole folder." = "To share them with an iPad or iPhone too, use iCloud Drive (install iCloud for Windows): it is the only cloud drive iPadOS lets apps use for a whole folder."
-// Source/LibraryPanel.cpp:946
+// Source/LibraryPanel.cpp:950
 "Use {folder}" = "Use {folder}"
-// Source/LibraryPanel.cpp:948
+// Source/LibraryPanel.cpp:952
 "Keep them on this iPad" = "Keep them on this iPad"
-// Source/LibraryPanel.cpp:959
-"Choose a folder in iCloud Drive" = "Choose a folder in iCloud Drive"
 // Source/LibraryPanel.cpp:963
+"Choose a folder in iCloud Drive" = "Choose a folder in iCloud Drive"
+// Source/LibraryPanel.cpp:967
 "Search topics" = "Search topics"
-// Source/LibraryPanel.cpp:973
+// Source/LibraryPanel.cpp:977
 "Show only topics with a tag (on the topic or one of its resources)" = "Show only topics with a tag (on the topic or one of its resources)"
-// Source/LibraryPanel.cpp:1011
+// Source/LibraryPanel.cpp:1015
 "Library folder: {folder}" = "Library folder: {folder}"
-// Source/LibraryPanel.cpp:1047
+// Source/LibraryPanel.cpp:1051
 "Choose the library folder" = "Choose the library folder"
-// Source/LibraryPanel.cpp:1061
+// Source/LibraryPanel.cpp:1065
 "Practice Vibes can't use that folder. Try another one, or keep the topics on this device." = "Practice Vibes can't use that folder. Try another one, or keep the topics on this device."
-// Source/LibraryPanel.cpp:1078
-"Show the folder" = "Show the folder"
-// Source/LibraryPanel.cpp:1079
-"To share topics with an iPad or iPhone, use a folder in iCloud Drive" = "To share topics with an iPad or iPhone, use a folder in iCloud Drive"
 // Source/LibraryPanel.cpp:1082
-"Files app: On My iPad > Practice Vibes > Library" = "Files app: On My iPad > Practice Vibes > Library"
-// Source/LibraryPanel.cpp:1084
-"Only iCloud Drive can keep topics in sync with your other devices" = "Only iCloud Drive can keep topics in sync with your other devices"
+"Show the folder" = "Show the folder"
+// Source/LibraryPanel.cpp:1083
+"To share topics with an iPad or iPhone, use a folder in iCloud Drive" = "To share topics with an iPad or iPhone, use a folder in iCloud Drive"
 // Source/LibraryPanel.cpp:1086
+"Files app: On My iPad > Practice Vibes > Library" = "Files app: On My iPad > Practice Vibes > Library"
+// Source/LibraryPanel.cpp:1088
+"Only iCloud Drive can keep topics in sync with your other devices" = "Only iCloud Drive can keep topics in sync with your other devices"
+// Source/LibraryPanel.cpp:1090
 "Use a different folder..." = "Use a different folder..."
-// Source/LibraryPanel.cpp:1091
+// Source/LibraryPanel.cpp:1095
 "Use the folder on this iPad" = "Use the folder on this iPad"
-// Source/LibraryPanel.cpp:1093
+// Source/LibraryPanel.cpp:1097
 "Use the default folder" = "Use the default folder"
-// Source/LibraryPanel.cpp:1100
+// Source/LibraryPanel.cpp:1104
 "Check for changes now" = "Check for changes now"
-// Source/LibraryPanel.cpp:1108
-"Storage and clean-up..." = "Storage and clean-up..."
-// Source/LibraryPanel.cpp:1110
-"Import a shared topic (.pvtopic)..." = "Import a shared topic (.pvtopic)..."
 // Source/LibraryPanel.cpp:1112
+"Storage and clean-up..." = "Storage and clean-up..."
+// Source/LibraryPanel.cpp:1114
+"Import a shared topic (.pvtopic)..." = "Import a shared topic (.pvtopic)..."
+// Source/LibraryPanel.cpp:1116
 "Show the shared topics folder" = "Show the shared topics folder"
-// Source/LibraryPanel.cpp:1126
+// Source/LibraryPanel.cpp:1130
 "Storage and clean-up" = "Storage and clean-up"
-// Source/LibraryPanel.cpp:1142
+// Source/LibraryPanel.cpp:1146
 "Save and show in Explorer" = "Save and show in Explorer"
-// Source/LibraryPanel.cpp:1224
+// Source/LibraryPanel.cpp:1152
+"Save and show in the file manager" = "Save and show in the file manager"
+// Source/LibraryPanel.cpp:1231
 "Share {title}" = "Share {title}"
-// Source/LibraryPanel.cpp:1235
+// Source/LibraryPanel.cpp:1242
 "Assignment: {title}" = "Assignment: {title}"
-// Source/LibraryPanel.cpp:1262
+// Source/LibraryPanel.cpp:1269
 "Import a shared topic" = "Import a shared topic"
-// Source/LibraryPanel.cpp:1293
+// Source/LibraryPanel.cpp:1300
 "Could not read the chosen file." = "Could not read the chosen file."
-// Source/LibraryPanel.cpp:1301
+// Source/LibraryPanel.cpp:1308
 "Choose where your library lives first (Topics tab), then open the shared topic again." = "Choose where your library lives first (Topics tab), then open the shared topic again."
-// Source/LibraryPanel.cpp:1340
+// Source/LibraryPanel.cpp:1347
 "Import shared topic" = "Import shared topic"
-// Source/LibraryPanel.cpp:1426
+// Source/LibraryPanel.cpp:1433
 "{n} file to sort into topics|{n} files to sort into topics" = "{n} file to sort into topics|{n} files to sort into topics"
-// Source/LibraryPanel.cpp:1434
+// Source/LibraryPanel.cpp:1441
 "(untitled)" = "(untitled)"
-// Source/LibraryPanel.cpp:1438
+// Source/LibraryPanel.cpp:1445
 "{n} resource|{n} resources" = "{n} resource|{n} resources"
-// Source/LibraryPanel.cpp:1472
+// Source/LibraryPanel.cpp:1479
 "All topics" = "All topics"
-// Source/LibraryPanel.cpp:1478
+// Source/LibraryPanel.cpp:1485
 "No tags yet: type them under a topic's title or in a resource's details" = "No tags yet: type them under a topic's title or in a resource's details"
-// Source/LibraryPanel.cpp:1509
+// Source/LibraryPanel.cpp:1516
 "Students" = "Students"
-// Source/LibraryPanel.cpp:1538
+// Source/LibraryPanel.cpp:1545
 "Group: {name}  ({count})" = "Group: {name}  ({count})"
-// Source/LibraryPanel.cpp:1548
+// Source/LibraryPanel.cpp:1555
 "New group (ensemble)..." = "New group (ensemble)..."
-// Source/LibraryPanel.cpp:1551
+// Source/LibraryPanel.cpp:1558
 "Edit groups..." = "Edit groups..."
-// Source/LibraryPanel.cpp:1561
+// Source/LibraryPanel.cpp:1568
 "Tags" = "Tags"
-// Source/LibraryPanel.cpp:1562
+// Source/LibraryPanel.cpp:1569
 "Student: {name}   (change / clear)" = "Student: {name}   (change / clear)"
-// Source/LibraryPanel.cpp:1563
+// Source/LibraryPanel.cpp:1570
 "Group: {name}   (change / clear)" = "Group: {name}   (change / clear)"
-// Source/LibraryPanel.cpp:1564
+// Source/LibraryPanel.cpp:1571
 "Tag: {tag}   (change / clear)" = "Tag: {tag}   (change / clear)"
-// Source/LibraryPanel.cpp:1604
+// Source/LibraryPanel.cpp:1611
 "Send to each member" = "Send to each member"
-// Source/LibraryPanel.cpp:1622
+// Source/LibraryPanel.cpp:1629
 "Groups" = "Groups"
-// Source/LibraryPanel.cpp:1632
+// Source/LibraryPanel.cpp:1639
 "Could not save the groups." = "Could not save the groups."
-// Source/LibraryPanel.cpp:1701
+// Source/LibraryPanel.cpp:1708
 "No topics yet.\n\nA topic is anything you practise: a technique, a song, a lesson.\nPress \"+ New topic\" to create one, then add notes, documents, audio files and links." = "No topics yet.\n\nA topic is anything you practise: a technique, a song, a lesson.\nPress \"+ New topic\" to create one, then add notes, documents, audio files and links."
-// Source/LibraryPanel.cpp:1703
+// Source/LibraryPanel.cpp:1710
 "Select a topic on the left." = "Select a topic on the left."
-// Source/LibraryPanel.cpp:1862
-"Keep which version? The others go to the bin." = "Keep which version? The others go to the bin."
-// Source/LibraryPanel.cpp:1868
-"(no title)" = "(no title)"
 // Source/LibraryPanel.cpp:1869
+"Keep which version? The others go to the bin." = "Keep which version? The others go to the bin."
+// Source/LibraryPanel.cpp:1875
+"(no title)" = "(no title)"
+// Source/LibraryPanel.cpp:1876
 "date format::%d %b %H:%M:%S" = "%d %b %H:%M:%S"
-// Source/LibraryPanel.cpp:1870
+// Source/LibraryPanel.cpp:1877
 "\"{title}\", saved {when}, {n} resource (the one shown)|\"{title}\", saved {when}, {n} resources (the one shown)" = "\"{title}\", saved {when}, {n} resource (the one shown)|\"{title}\", saved {when}, {n} resources (the one shown)"
-// Source/LibraryPanel.cpp:1872
+// Source/LibraryPanel.cpp:1879
 "\"{title}\", saved {when}, {n} resource ({file})|\"{title}\", saved {when}, {n} resources ({file})" = "\"{title}\", saved {when}, {n} resource ({file})|\"{title}\", saved {when}, {n} resources ({file})"
-// Source/LibraryPanel.cpp:1889
+// Source/LibraryPanel.cpp:1896
 "Could not tidy up the copies in {folder}" = "Could not tidy up the copies in {folder}"
-// Source/LibraryPanel.cpp:1948
+// Source/LibraryPanel.cpp:1955
 "Could not create a topic folder in {folder}" = "Could not create a topic folder in {folder}"
-// Source/LibraryPanel.cpp:1963
-"This can't be undone." = "This can't be undone."
-// Source/LibraryPanel.cpp:1965
-"The folder goes to the Recycle Bin." = "The folder goes to the Recycle Bin."
-// Source/LibraryPanel.cpp:1969
-"Delete \"{title}\" with its notes and {n} file?|Delete \"{title}\" with its notes and {n} files?" = "Delete \"{title}\" with its notes and {n} file?|Delete \"{title}\" with its notes and {n} files?"
 // Source/LibraryPanel.cpp:1970
+"This can't be undone." = "This can't be undone."
+// Source/LibraryPanel.cpp:1972
+"The folder goes to the Recycle Bin." = "The folder goes to the Recycle Bin."
+// Source/LibraryPanel.cpp:1976
+"Delete \"{title}\" with its notes and {n} file?|Delete \"{title}\" with its notes and {n} files?" = "Delete \"{title}\" with its notes and {n} file?|Delete \"{title}\" with its notes and {n} files?"
+// Source/LibraryPanel.cpp:1977
 "Delete \"{title}\" with its notes?" = "Delete \"{title}\" with its notes?"
-// Source/LibraryPanel.cpp:1980
+// Source/LibraryPanel.cpp:1987
 "Could not delete the topic folder (is a file in it open in another app?)." = "Could not delete the topic folder (is a file in it open in another app?)."
-// Source/LibraryPanel.cpp:1989
+// Source/LibraryPanel.cpp:1996
 "Add files to the topic" = "Add files to the topic"
-// Source/LibraryPanel.cpp:2019
+// Source/LibraryPanel.cpp:2026
 "Could not copy: {files}" = "Could not copy: {files}"
-// Source/LibraryPanel.cpp:2079
+// Source/LibraryPanel.cpp:2086
 "Add link" = "Add link"
-// Source/LibraryPanel.cpp:2079
+// Source/LibraryPanel.cpp:2086
 "Edit resource" = "Edit resource"
-// Source/LibraryPanel.cpp:2106
+// Source/LibraryPanel.cpp:2113
 "Edit title and description..." = "Edit title and description..."
-// Source/LibraryPanel.cpp:2107
+// Source/LibraryPanel.cpp:2114
 "Move up" = "Move up"
-// Source/LibraryPanel.cpp:2108
+// Source/LibraryPanel.cpp:2115
 "Move down" = "Move down"
-// Source/LibraryPanel.cpp:2112
+// Source/LibraryPanel.cpp:2119
 "Show in folder" = "Show in folder"
-// Source/LibraryPanel.cpp:2116
+// Source/LibraryPanel.cpp:2123
 "Open in the browser" = "Open in the browser"
-// Source/LibraryPanel.cpp:2119
+// Source/LibraryPanel.cpp:2126
 "Remove (deletes the file)" = "Remove (deletes the file)"
-// Source/LibraryPanel.cpp:2119
+// Source/LibraryPanel.cpp:2126
 "Remove link" = "Remove link"
-// Source/LibraryPanel.cpp:2128
+// Source/LibraryPanel.cpp:2135
 "Could not remove the file (is it open in another app?)." = "Could not remove the file (is it open in another app?)."
-// Source/LibraryPanel.cpp:2141
+// Source/LibraryPanel.cpp:2148
 "Remove resource" = "Remove resource"
-// Source/LibraryPanel.cpp:2142
+// Source/LibraryPanel.cpp:2149
 "Remove \"{title}\" and delete its file from the topic folder?" = "Remove \"{title}\" and delete its file from the topic folder?"
-// Source/LibraryPanel.cpp:2162
-"Could not move {file}" = "Could not move {file}"
 // Source/LibraryPanel.cpp:2169
+"Could not move {file}" = "Could not move {file}"
+// Source/LibraryPanel.cpp:2176
 "New topic named \"{name}\"" = "New topic named \"{name}\""
-// Source/LibraryPanel.cpp:2234
+// Source/LibraryPanel.cpp:2241
 "This kind of file can't be shown on the iPad." = "This kind of file can't be shown on the iPad."
-// Source/LibraryPanel.cpp:2237
+// Source/LibraryPanel.cpp:2244
 "No app on this computer opens {file}" = "No app on this computer opens {file}"
-// Source/LibraryPanel.cpp:2244
+// Source/LibraryPanel.cpp:2251
 "OK" = "OK"
-// Source/LibraryPanel.cpp:2244
+// Source/LibraryPanel.cpp:2251
 "Topics" = "Topics"
 // Source/LibraryPanel.h:119
 "Choose a folder..." = "Choose a folder..."
@@ -1054,74 +1056,76 @@ countries: (two-letter language code, e.g. it)
 // Source/MainComponent.cpp:1979
 "Follow the system (Appearance setting)" = "Follow the system (Appearance setting)"
 // Source/MainComponent.cpp:1981
+"Follow the system (desktop colour scheme)" = "Follow the system (desktop colour scheme)"
+// Source/MainComponent.cpp:1983
 "Follow the system (Windows app mode)" = "Follow the system (Windows app mode)"
-// Source/MainComponent.cpp:1993
+// Source/MainComponent.cpp:1995
 "Language" = "Language"
-// Source/MainComponent.cpp:1999
+// Source/MainComponent.cpp:2001
 "Device language" = "Device language"
-// Source/MainComponent.cpp:2011
+// Source/MainComponent.cpp:2013
 "The language of the app. Words musicians use everywhere (Looper, Loop) and note names stay as they are." = "The language of the app. Words musicians use everywhere (Looper, Loop) and note names stay as they are."
-// Source/MainComponent.cpp:2016
+// Source/MainComponent.cpp:2018
 "Restart the app to apply the new language." = "Restart the app to apply the new language."
-// Source/MainComponent.cpp:2089
+// Source/MainComponent.cpp:2091
 "From any MIDI input" = "From any MIDI input"
-// Source/MainComponent.cpp:2090
+// Source/MainComponent.cpp:2092
 "Don't count MIDI notes" = "Don't count MIDI notes"
-// Source/MainComponent.cpp:2093
+// Source/MainComponent.cpp:2095
 "Only from {device}" = "Only from {device}"
-// Source/MainComponent.cpp:2093
+// Source/MainComponent.cpp:2095
 "Only from {device} (not connected)" = "Only from {device} (not connected)"
-// Source/MainComponent.cpp:2112
-"No audio input open" = "No audio input open"
 // Source/MainComponent.cpp:2114
+"No audio input open" = "No audio input open"
+// Source/MainComponent.cpp:2116
 "MIDI keyboard notes still count as playing" = "MIDI keyboard notes still count as playing"
-// Source/MainComponent.cpp:2119
-"Default for this input: automatic" = "Default for this input: automatic"
-// Source/MainComponent.cpp:2119
-"Default for this input: with Start / Pause" = "Default for this input: with Start / Pause"
-// Source/MainComponent.cpp:2120
-"Automatic: count the time I play" = "Automatic: count the time I play"
 // Source/MainComponent.cpp:2121
-"Only between Start and Pause (Today tab)" = "Only between Start and Pause (Today tab)"
+"Default for this input: automatic" = "Default for this input: automatic"
+// Source/MainComponent.cpp:2121
+"Default for this input: with Start / Pause" = "Default for this input: with Start / Pause"
 // Source/MainComponent.cpp:2122
+"Automatic: count the time I play" = "Automatic: count the time I play"
+// Source/MainComponent.cpp:2123
+"Only between Start and Pause (Today tab)" = "Only between Start and Pause (Today tab)"
+// Source/MainComponent.cpp:2124
 "Only MIDI keyboard notes (ignore the sound)" = "Only MIDI keyboard notes (ignore the sound)"
-// Source/MainComponent.cpp:2125
+// Source/MainComponent.cpp:2127
 "\"{name}\" looks like a microphone: it hears the room too" = "\"{name}\" looks like a microphone: it hears the room too"
-// Source/MainComponent.cpp:2126
+// Source/MainComponent.cpp:2128
 "\"{name}\" looks like an audio interface" = "\"{name}\" looks like an audio interface"
-// Source/MainComponent.cpp:2146
+// Source/MainComponent.cpp:2148
 "I teach" = "I teach"
-// Source/MainComponent.cpp:2146
+// Source/MainComponent.cpp:2148
 "Show the Log tab" = "Show the Log tab"
-// Source/MainComponent.cpp:2147
+// Source/MainComponent.cpp:2149
 "About Practice Vibes" = "About Practice Vibes"
-// Source/MainComponent.cpp:2155
+// Source/MainComponent.cpp:2157
 "Audio settings" = "Audio settings"
-// Source/MainComponent.cpp:2229
+// Source/MainComponent.cpp:2231
 "Log" = "Log"
-// Source/MainComponent.cpp:2254
+// Source/MainComponent.cpp:2256
 "Pair a Bluetooth MIDI device" = "Pair a Bluetooth MIDI device"
-// Source/MainComponent.cpp:2261
+// Source/MainComponent.cpp:2263
 "Windows pairs Bluetooth devices itself. Switch the footswitch on, then add it in Windows Settings > Bluetooth & devices. Once it's paired, it shows up under MIDI inputs in the audio settings." = "Windows pairs Bluetooth devices itself. Switch the footswitch on, then add it in Windows Settings > Bluetooth & devices. Once it's paired, it shows up under MIDI inputs in the audio settings."
-// Source/MainComponent.cpp:2265
+// Source/MainComponent.cpp:2267
 "Pair the footswitch in the system's Bluetooth settings. Once it's paired, it shows up under MIDI inputs in the audio settings." = "Pair the footswitch in the system's Bluetooth settings. Once it's paired, it shows up under MIDI inputs in the audio settings."
-// Source/MainComponent.cpp:2299
+// Source/MainComponent.cpp:2301
 "Open Bluetooth settings" = "Open Bluetooth settings"
-// Source/MainComponent.cpp:2308
+// Source/MainComponent.cpp:2310
 "Bluetooth MIDI" = "Bluetooth MIDI"
-// Source/MainComponent.cpp:2328
+// Source/MainComponent.cpp:2330
 "Tuner" = "Tuner"
-// Source/PlayerProcessor.cpp:80
+// Source/PlayerProcessor.cpp:83
 "can't decode this {format} file: {error}" = "can't decode this {format} file: {error}"
-// Source/PlayerProcessor.cpp:92
+// Source/PlayerProcessor.cpp:95
 "could not open the file" = "could not open the file"
-// Source/PlayerProcessor.cpp:108
+// Source/PlayerProcessor.cpp:111
 "unsupported audio format ({extension})" = "unsupported audio format ({extension})"
-// Source/PlayerProcessor.cpp:109
+// Source/PlayerProcessor.cpp:112
 "unsupported or damaged audio file" = "unsupported or damaged audio file"
-// Source/PlayerProcessor.cpp:117
+// Source/PlayerProcessor.cpp:120
 "the file contains no audio" = "the file contains no audio"
-// Source/PlayerProcessor.cpp:403
+// Source/PlayerProcessor.cpp:406
 "nothing to export" = "nothing to export"
 // Source/PluginCatalogue.cpp:20
 "Effect" = "Effect"

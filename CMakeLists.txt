@@ -60,12 +60,19 @@ else()
     set(PV_MACOS FALSE)
 endif()
 
-# Stem separation runs the Demucs network with ONNX Runtime (MIT), Windows and macOS desktop only. Only its headers
-# are used at build time; the runtime library ships with the app and is loaded on first use (Windows: onnxruntime.dll
-# next to the exe; macOS: a universal arm64 + x86_64 libonnxruntime.dylib in Contents/Frameworks).
+if(CMAKE_SYSTEM_NAME STREQUAL "Linux")
+    set(PV_LINUX TRUE)
+else()
+    set(PV_LINUX FALSE)
+endif()
+
+# Stem separation runs the Demucs network with ONNX Runtime (MIT), desktop only (Windows, macOS, Linux x86_64). Only
+# its headers are used at build time; the runtime library ships with the app and is loaded on first use (Windows:
+# onnxruntime.dll next to the exe; macOS: a universal arm64 + x86_64 libonnxruntime.dylib in Contents/Frameworks;
+# Linux: libonnxruntime.so next to the executable).
 # Source: Microsoft's official NuGet package (same binaries as the GitHub release archives, which stopped being
 # downloadable). The hash pins the exact file.
-if(WIN32 OR PV_MACOS)
+if(WIN32 OR PV_MACOS OR (PV_LINUX AND CMAKE_SYSTEM_PROCESSOR MATCHES "x86_64|AMD64"))
     set(PV_ONNXRUNTIME_VERSION 1.20.1)
     FetchContent_Declare(onnxruntime
         URL           https://api.nuget.org/v3-flatcontainer/microsoft.ml.onnxruntime/${PV_ONNXRUNTIME_VERSION}/microsoft.ml.onnxruntime.${PV_ONNXRUNTIME_VERSION}.nupkg
@@ -77,6 +84,8 @@ if(WIN32 OR PV_MACOS)
 
     if(WIN32)
         set(PV_ONNXRUNTIME_LIB ${PV_ONNXRUNTIME_DIR}/runtimes/win-x64/native/onnxruntime.dll)
+    elseif(PV_LINUX)
+        set(PV_ONNXRUNTIME_LIB ${PV_ONNXRUNTIME_DIR}/runtimes/linux-x64/native/libonnxruntime.so)
     else()
         # The package has one dylib per architecture: join them into a universal one.
         set(PV_ONNXRUNTIME_LIB ${CMAKE_BINARY_DIR}/onnxruntime-universal/libonnxruntime.dylib)
@@ -182,6 +191,7 @@ target_sources(PracticeVibes PRIVATE
     Source/LooperPanel.cpp
     Source/MainComponent.cpp
     Source/OnnxDemucs.cpp
+    Source/FfmpegAudio.cpp
     Source/MediaFoundationAudio.cpp
     Source/MetronomeProcessor.cpp
     Source/MidiMonitor.cpp
@@ -235,6 +245,17 @@ if(WIN32)
         JUCE_WASAPI=1
         JUCE_ASIO=1               # ASIO SDK headers are bundled with JUCE (Steinberg dual licence, used under GPLv3)
         JUCE_DIRECTSOUND=0)
+endif()
+
+# Linux: VST3 and LV2 plugins (LV2 is what most Linux guitar plugins ship as: Guitarix, Neural Amp Modeler, ...).
+# Audio through ALSA (PipeWire's ALSA layer on current desktops) or JACK (PipeWire's JACK layer, or a JACK server);
+# JUCE loads libjack at run time, so JACK is optional for users.
+if(PV_LINUX)
+    target_compile_definitions(PracticeVibes PRIVATE
+        JUCE_PLUGINHOST_VST3=1
+        JUCE_PLUGINHOST_LV2=1
+        JUCE_ALSA=1
+        JUCE_JACK=1)
 endif()
 
 # macOS: VST3 plugins too (AudioUnits are hosted on all Apple platforms via PLUGINHOST_AU).
@@ -350,6 +371,7 @@ if(NOT CMAKE_SYSTEM_NAME STREQUAL "iOS")
         Source/Localisation.cpp
         Source/LoopFiles.cpp
         Source/Looper.cpp
+        Source/FfmpegAudio.cpp
         Source/MediaFoundationAudio.cpp
         Source/MetronomeProcessor.cpp
         Source/PlayerProcessor.cpp

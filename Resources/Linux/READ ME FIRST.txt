@@ -1,0 +1,45 @@
+Practice Vibes for Linux (test build)
+=====================================
+
+Free software under the GNU AGPLv3 (see LICENSE.txt and THIRD_PARTY_NOTICES.md).
+
+Built on Ubuntu 24.04 for x86_64 (64-bit Intel / AMD) PCs. It should run on Ubuntu 24.04 or later and the
+distributions based on it (Kubuntu, Linux Mint 22, Pop!_OS, ...).
+
+Install
+-------
+1. Install what the app uses from the system (once):
+     sudo apt install libasound2t64 libfreetype6 libfontconfig1 libwebkit2gtk-4.1-0 ffmpeg
+   - libwebkit2gtk-4.1-0: the Fretboard tab, the document viewer and the YouTube player.
+   - ffmpeg: recorded takes, exported mixes, stems and .m4a songs (AAC). Without it these don't work.
+   - Optional, for JACK audio: pipewire-jack (PipeWire desktops) or a JACK server.
+2. Extract this archive anywhere you like (for example in your home folder) and keep the files together.
+3. Run ./install.sh from the extracted folder. It adds Practice Vibes to the application menu and lets
+   .pvtopic files open with it, for your user only (no root needed). Run it again if you move the folder.
+   ./install.sh --remove takes both away again.
+4. Start Practice Vibes from the menu, or run "./Practice Vibes" in the folder.
+
+Audio
+-----
+Audio settings offers ALSA and JACK. On current desktops (PipeWire) the ALSA "default" or "pipewire" device
+works with other apps playing at the same time. For low latency with an audio interface, choose JACK
+(needs pipewire-jack or a JACK server), or ALSA with the interface's own hw: device (then the interface is
+used by Practice Vibes only).
+
+Plugins
+-------
+VST3 and LV2 plugins are found in the usual folders (~/.vst3, ~/.lv2, /usr/lib/vst3, /usr/lib/lv2, ...).
+Open the Rig tab and scan once after installing new ones.
+
+Bluetooth MIDI footswitch
+-------------------------
+Pair it in the desktop's Bluetooth settings. Once it's paired, it shows up under MIDI inputs in the
+audio settings.
+
+Problems?
+---------
+The log file is here:
+  ~/.config/Practice Vibes/PracticeVibes.log
+Please open an issue at https://github.com/camillopatricelli/practice-vibes/issues
+with a short description of what happened, the log, and the text from
+Audio settings > About Practice Vibes > Copy diagnostic info.

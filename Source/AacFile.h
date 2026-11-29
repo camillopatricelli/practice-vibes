@@ -6,7 +6,7 @@ namespace pv
 {
 
 /** Writes AAC .m4a files with the system's own encoder: Media Foundation on Windows, AudioToolbox on Apple
-    platforms. Used for recorded takes (small files) and exported mixes (to share). */
+    platforms, the ffmpeg program on Linux (when installed). Used for recorded takes (small files) and exported mixes (to share). */
 namespace AacFile
 {
     bool isAvailable();

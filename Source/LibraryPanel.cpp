@@ -41,6 +41,10 @@ namespace
        #if JUCE_IOS
         // WKWebView shows PDFs, images, plain text, Office/iWork documents and video.
         return classifyFileName (f.getFileName()) != ResourceKind::audio && ext != ".gdoc" && ext != ".gsheet" && ext != ".gslides";
+       #elif JUCE_LINUX
+        // WebKitGTK has no PDF viewer: PDFs open in the desktop's own app (Okular, Evince, ...).
+        return juce::StringArray { ".jpg", ".jpeg", ".png", ".gif", ".webp", ".bmp", ".svg",
+                                   ".txt", ".htm", ".html", ".mp4", ".webm", ".m4v" }.contains (ext);
        #else
         return juce::StringArray { ".pdf", ".jpg", ".jpeg", ".png", ".gif", ".webp", ".bmp", ".svg",
                                    ".txt", ".htm", ".html", ".mp4", ".webm", ".m4v" }.contains (ext);
@@ -1143,6 +1147,9 @@ void LibraryPanel::shareTopic (const juce::String& topicId)
    #elif JUCE_MAC
     const auto folder = sharedTopicsFolder();
     const juce::String buttonText = tr ("Share...");
+   #elif JUCE_LINUX
+    const auto folder = sharedTopicsFolder();
+    const juce::String buttonText = tr ("Save and show in the file manager");
    #else
     const auto folder = juce::File::getSpecialLocation (juce::File::tempDirectory).getChildFile ("Shared topics");
     const juce::String buttonText = tr ("Share...");

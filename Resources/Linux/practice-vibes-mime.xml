@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Practice Vibes shared topics (.pvtopic): a zip with the topic and its files. Installed by install.sh. -->
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="application/x-practicevibes-topic">
+    <comment>Practice Vibes topic</comment>
+    <sub-class-of type="application/zip"/>
+    <glob pattern="*.pvtopic"/>
+  </mime-type>
+</mime-info>

@@ -7,14 +7,18 @@ for the project.
 
 The embedded YouTube player uses the YouTube IFrame Player API under the YouTube API Services Terms of Service.
 
+On Linux the app also uses programs and libraries of the system that are not part of this download: ffmpeg (AAC / M4A
+files, run as a separate program), WebKitGTK and GTK (web pages), ALSA and JACK (audio). They come with their own licences.
+
 | Component | Version | Used for | Licence | Platforms |
 |---|---|---|---|---|
 | JUCE | 9.0.5 | Application framework (audio, interface, plugin hosting) | AGPLv3 (JUCE is dual-licensed; used under AGPLv3) | all |
 | Signalsmith Stretch | 1.4.0 | Speed and pitch change | MIT | all |
 | Signalsmith Linear | (pinned by Stretch) | Maths used by Signalsmith Stretch | MIT | all |
-| ONNX Runtime | 1.20.1 | Runs the stem separation model | MIT | Windows, macOS |
+| ONNX Runtime | 1.20.1 | Runs the stem separation model | MIT | Windows, macOS, Linux |
 | Microsoft WebView2 SDK (static loader) | 1.0.3485.44 | In-app web viewer | BSD-3-Clause (Microsoft) | Windows |
-| VST3 SDK (bundled with JUCE) | 3.8.0 | Hosting VST3 plugins | MIT | Windows, macOS |
+| VST3 SDK (bundled with JUCE) | 3.8.0 | Hosting VST3 plugins | MIT | Windows, macOS, Linux |
+| LV2, lilv, serd, sord, sratom (bundled with JUCE) |  | Hosting LV2 plugins | ISC | Linux |
 | ASIO SDK (bundled with JUCE) | 2.3 | ASIO audio drivers | GPLv3 (Steinberg dual licence; used under GPLv3, combined with AGPLv3 as GPLv3 section 13 allows) | Windows |
 | zlib (bundled with JUCE) | 1.3.2 | Compression | Zlib | all |
 | HarfBuzz (bundled with JUCE) | 15.0.0 | Text shaping | MIT (Old MIT variant) | all |
@@ -31,7 +35,7 @@ The embedded YouTube player uses the YouTube IFrame Player API under the YouTube
 | opusfile (bundled with JUCE) |  | Opus audio files | BSD-3-Clause | all |
 | libopusenc (bundled with JUCE) |  | Opus audio files | BSD-3-Clause | all |
 | Lucide icons |  | Shapes of some interface icons | ISC (icons derived from Feather: MIT) | all |
-| Demucs (htdemucs_6s model) | v4 | Stem separation model, downloaded on first use | MIT | Windows, macOS |
+| Demucs (htdemucs_6s model) | v4 | Stem separation model, downloaded on first use | MIT | Windows, macOS, Linux |
 | Outfit font |  | Headings | SIL Open Font License 1.1 | all |
 | DM Sans font |  | Interface text | SIL Open Font License 1.1 | all |
 | Archivo font |  | Text of the Fretboard tab | SIL Open Font License 1.1 | all |
@@ -197,6 +201,31 @@ SOFTWARE.
 ```
 
 VST is a registered trademark of Steinberg Media Technologies GmbH.
+
+### LV2, lilv, serd, sord, sratom (bundled with JUCE)
+
+Sources: https://lv2plug.in, https://drobilla.net/software (Linux build only)
+
+```
+LV2: Copyright 2006-2012 Steve Harris, David Robillard. Based on LADSPA, Copyright 2000-2002 Richard W.E. Furse,
+Paul Barton-Davis, Stefan Westerfeld.
+lilv: Copyright 2011-2021 David Robillard <d@drobilla.net>
+serd: Copyright 2011-2021 David Robillard <d@drobilla.net>
+sord: Copyright 2011-2021 David Robillard <d@drobilla.net>
+sratom: Copyright 2012-2021 David Robillard <d@drobilla.net>
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THIS SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+```
 
 ### ASIO SDK (bundled with JUCE)
 

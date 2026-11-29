@@ -35,12 +35,21 @@
         "CMAKE_OSX_DEPLOYMENT_TARGET": "16.0"
       },
       "condition": { "type": "equals", "lhs": "${hostSystemName}", "rhs": "Darwin" }
+    },
+    {
+      "name": "linux",
+      "displayName": "Linux (Ninja Multi-Config, system compiler)",
+      "generator": "Ninja Multi-Config",
+      "binaryDir": "${sourceDir}/build/linux",
+      "condition": { "type": "equals", "lhs": "${hostSystemName}", "rhs": "Linux" }
     }
   ],
   "buildPresets": [
     { "name": "windows-debug",   "configurePreset": "windows", "configuration": "Debug" },
     { "name": "windows-release", "configurePreset": "windows", "configuration": "Release" },
     { "name": "macos-debug",     "configurePreset": "macos",   "configuration": "Debug" },
-    { "name": "macos-release",   "configurePreset": "macos",   "configuration": "Release" }
+    { "name": "macos-release",   "configurePreset": "macos",   "configuration": "Release" },
+    { "name": "linux-debug",     "configurePreset": "linux",   "configuration": "Debug" },
+    { "name": "linux-release",   "configurePreset": "linux",   "configuration": "Release" }
   ]
 }

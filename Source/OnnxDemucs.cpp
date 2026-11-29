@@ -1,10 +1,11 @@
-// The Demucs network run by ONNX Runtime (Windows and macOS). The runtime library ships with the app (Windows:
-// onnxruntime.dll next to the exe; macOS: libonnxruntime.dylib in Contents/Frameworks) and is loaded on first use,
+// The Demucs network run by ONNX Runtime (Windows, macOS and Linux). The runtime library ships with the app (Windows:
+// onnxruntime.dll next to the exe; macOS: libonnxruntime.dylib in Contents/Frameworks; Linux: libonnxruntime.so next
+// to the executable) and is loaded on first use,
 // so the app starts (and everything else works) even without it.
 
 #include "Stems.h"
 
-#if (JUCE_WINDOWS || JUCE_MAC) && PV_HAS_ONNX
+#if (JUCE_WINDOWS || JUCE_MAC || JUCE_LINUX) && PV_HAS_ONNX
  #define PV_ONNX_RUNTIME 1
 #else
  #define PV_ONNX_RUNTIME 0
@@ -38,6 +39,8 @@ static juce::File runtimeFile()
 
    #if JUCE_WINDOWS
     return exe.getSiblingFile ("onnxruntime.dll");
+   #elif JUCE_LINUX
+    return exe.getSiblingFile ("libonnxruntime.so");
    #else
     // App bundle: Contents/MacOS/<exe> -> Contents/Frameworks. Console tools: next to the executable.
     const auto inBundle = exe.getParentDirectory().getSiblingFile ("Frameworks").getChildFile ("libonnxruntime.dylib");

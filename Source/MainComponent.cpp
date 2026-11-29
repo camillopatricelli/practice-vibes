@@ -1977,6 +1977,8 @@ void MainComponent::openAudioSettings()
             themeBox.addItem (tr ("Light"), 1 + (int) theme::Mode::light);
            #if JUCE_MAC || JUCE_IOS
             themeBox.addItem (tr ("Follow the system (Appearance setting)"), 1 + (int) theme::Mode::system);
+           #elif JUCE_LINUX
+            themeBox.addItem (tr ("Follow the system (desktop colour scheme)"), 1 + (int) theme::Mode::system);
            #else
             themeBox.addItem (tr ("Follow the system (Windows app mode)"), 1 + (int) theme::Mode::system);
            #endif
