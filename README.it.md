@@ -2,7 +2,7 @@
 
 [🇬🇧 English](README.md) | 🇮🇹 Italiano
 
-Un'app per esercitarsi, per chitarristi, bassisti e altri musicisti, su **iPad, Windows e macOS**.
+Un'app per esercitarsi, per chitarristi, bassisti e altri musicisti, su **iPad, Windows, macOS e Linux**.
 Software open source con licenza [GNU AGPLv3](LICENSE): gratis, senza account, senza pubblicità, senza tracciamento.
 
 Riunisce in un posto solo quello per cui di solito servono diverse app: un lettore che rallenta i brani e li mette in
@@ -33,7 +33,7 @@ effetti, una pedaliera MIDI e uno spazio per le tue lezioni e i tuoi appunti. E 
 
 - **Lettore di brani**: WAV, AIFF, FLAC, MP3, M4A e video di YouTube. Velocità dal 25 al 150 % senza cambiare
   l'intonazione, intonazione ±12 semitoni, loop A-B agganciato alle battute, zoom della forma d'onda.
-- **Stem** (Windows, macOS): divide un brano in tracce separate (voce, chitarra, basso, batteria, piano e altro), poi
+- **Stem** (Windows, macOS, Linux): divide un brano in tracce separate (voce, chitarra, basso, batteria, piano e altro), poi
   puoi silenziarle, ascoltarle da sole o bilanciarle.
 - **Accordi, beat e tempi in chiave** riconosciuti automaticamente e mostrati mentre suoni.
 - **Metronomo** con suddivisioni, swing, diversi suoni, aumento graduale del tempo e "segui i beat del brano".
@@ -45,7 +45,8 @@ effetti, una pedaliera MIDI e uno spazio per le tue lezioni e i tuoi appunti. E 
   piani di sessione. Niente diari da mantenere (lo fa la app per te!), niente notifiche.
 - **Argomenti**: le tue lezioni con appunti, tag, brani, PDF e link, in una cartella che scegli tu (mettila in iCloud
   Drive o in un'altra cartella cloud per usarla su tutti i tuoi dispositivi). Condividi un argomento come un unico file.
-- **Rig**: i tuoi plugin di effetti e strumenti (AUv3 su iPad, VST3 su Windows, Audio Unit e VST3 su macOS).
+- **Rig**: i tuoi plugin di effetti e strumenti (AUv3 su iPad, VST3 su Windows, Audio Unit e VST3 su macOS,
+  VST3 e LV2 su Linux).
 - **Footswitch**: qualsiasi pedaliera MIDI via USB o Bluetooth, con un'azione al tocco e una tenendo premuto.
 - Tema scuro e chiaro; italiano e inglese.
 
@@ -57,6 +58,7 @@ Dalla pagina dell'[ultima build](../../releases/tag/latest-build):
 |---|---|
 | Windows 10/11 (64 bit) | [PracticeVibes-windows.zip](../../releases/download/latest-build/PracticeVibes-windows.zip) |
 | macOS 12 o successivo (Apple Silicon e Intel) | [PracticeVibes-macos.dmg](../../releases/download/latest-build/PracticeVibes-macos.dmg) |
+| Linux x86_64 (Ubuntu 24.04 o successivo, Kubuntu, Linux Mint 22 e simili) | [PracticeVibes-linux-x86_64.tar.gz](../../releases/download/latest-build/PracticeVibes-linux-x86_64.tar.gz) |
 | iPad (iPadOS 16 o successivo) | [PracticeVibes.ipa](../../releases/download/latest-build/PracticeVibes.ipa) (si installa con SideStore, vedi sotto) |
 
 L'app non è firmata con certificati da sviluppatore a pagamento, quindi ogni sistema ti avvisa la prima volta. È
@@ -70,6 +72,11 @@ WebView2, incluso in Windows 11 (su Windows 10, se i documenti non si aprono, in
 avvio viene bloccato: su macOS 15 o successivo vai in Impostazioni di Sistema > Privacy e sicurezza e fai clic su
 **Apri comunque**; su macOS 12-14 fai clic destro sull'app e scegli **Apri**. Il file `READ ME FIRST.txt` nel .dmg
 spiega i dettagli (in inglese).
+
+**Linux** (nuova, non ancora provata su un PC vero). Installa quello che l'app usa dal sistema:
+`sudo apt install libwebkit2gtk-4.1-0 ffmpeg` (ffmpeg serve per take, mix esportati, stem e brani M4A). Estrai
+l'archivio dove vuoi, poi esegui `./install.sh` nella cartella estratta: aggiunge Practice Vibes al menu delle
+applicazioni, solo per il tuo utente. Il file `READ ME FIRST.txt` nella cartella spiega i dettagli (in inglese).
 
 **iPad.** L'app non è sull'App Store. Si installa con [SideStore](https://sidestore.io), che firma le app con il tuo
 Apple ID gratuito:
@@ -92,6 +99,7 @@ Vibes > Copia info diagnostiche** copia la versione e i dati del dispositivo da 
 di log si trova in:
 - Windows: `%APPDATA%\Practice Vibes\PracticeVibes.log`
 - macOS: `~/Library/Application Support/Practice Vibes/PracticeVibes.log`
+- Linux: `~/.config/Practice Vibes/PracticeVibes.log`
 - iPad: app File > Sul mio iPad > Practice Vibes
 
 Altre informazioni in [CONTRIBUTING.md](CONTRIBUTING.md) (in inglese).

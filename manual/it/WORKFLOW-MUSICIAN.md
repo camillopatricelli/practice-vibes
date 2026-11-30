@@ -50,8 +50,8 @@ Dettagli: capitolo **7. Looper e drum machine**.
 
 ## Suona sui brani: gli stem
 
-Apri un brano nella scheda **Studio** e dividilo in **stem** (voce, chitarra, basso, batteria, piano, altro) su Windows
-o Mac: circa 3 minuti per un brano di 4. Silenzia la parte che suoni e suonala tu, a qualsiasi velocità o tonalità.
+Apri un brano nella scheda **Studio** e dividilo in **stem** (voce, chitarra, basso, batteria, piano, altro) su Windows,
+Mac o Linux: circa 3 minuti per un brano di 4. Silenzia la parte che suoni e suonala tu, a qualsiasi velocità o tonalità.
 Gli stem salvati in una libreria condivisa si sentono anche sull'iPad. Accordi e beat vengono riconosciuti per te.
 
 Dettagli: capitolo **4. Lettore**.

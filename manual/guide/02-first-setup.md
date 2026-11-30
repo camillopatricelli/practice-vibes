@@ -100,7 +100,7 @@ Open the **Topics** tab. The first time, it asks **"Where should Practice Vibes 
   install **iCloud for Windows** first). On the iPad tap **Choose a folder in iCloud Drive** and pick the *same* folder.
 
 > **Why iCloud Drive?** iPadOS only lets apps use a whole folder from iCloud Drive. Google Drive, OneDrive and
-> Dropbox are greyed out in the iPad's folder picker. Between computers only (Windows and Mac), any synced folder
+> Dropbox are greyed out in the iPad's folder picker. Between computers only (Windows, Mac and Linux), any synced folder
 > works: OneDrive, Google Drive, Dropbox…
 
 You can change it later: **Topics** › **Library folder...** › **Use a different folder...**. The app doesn't move
@@ -112,8 +112,8 @@ More about topics and sharing in chapter 9.
 
 ## Theme
 
-**Audio settings** › **Display** › **Theme**: **Dark**, **Light**, or **Follow the system** (Windows app mode, or the
-iPad/Mac Appearance setting, including automatic day/night switching). It changes at once.
+**Audio settings** › **Display** › **Theme**: **Dark**, **Light**, or **Follow the system** (Windows app mode, the
+iPad/Mac Appearance setting, including automatic day/night switching, or the Linux desktop's colour scheme). It changes at once.
 
 ---
 

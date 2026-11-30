@@ -8,6 +8,7 @@ Practice Vibes is free software (GNU AGPLv3): free to download, no account. All 
 | iPad (iPadOS 16 or later) | **PracticeVibes.ipa**, installed with SideStore |
 | Windows 10 / 11 (64-bit) | **PracticeVibes-windows.zip** |
 | Mac (Apple Silicon or Intel, macOS 12 or later) | **PracticeVibes-macos.dmg** |
+| Linux (x86_64 PC, Ubuntu 24.04 or later, Kubuntu, Linux Mint 22 and similar) | **PracticeVibes-linux-x86_64.tar.gz** |
 
 The app isn't signed with paid developer certificates, so each system asks once before opening it. The steps below
 show how.
@@ -120,6 +121,27 @@ so macOS may block it once more: allow it the same way (step 3).
 
 ---
 
+## Linux
+
+The Linux version is new and hasn't been tried on a real PC yet: please report what works and what doesn't.
+
+1. Install what the app uses from your system, once. In a terminal:
+   `sudo apt install libwebkit2gtk-4.1-0 ffmpeg`
+   - **ffmpeg** handles AAC files: recorded takes, exported mixes, stems and M4A songs don't work without it.
+   - **libwebkit2gtk** shows the Fretboard tab, the document viewer and the YouTube player.
+   - For JACK audio, also `pipewire-jack` (on desktops with PipeWire, like current Ubuntu and Kubuntu).
+2. Download **PracticeVibes-linux-x86_64.tar.gz** from the [latest build](https://github.com/camillopatricelli/practice-vibes/releases/tag/latest-build) page and extract it, for example in your home folder.
+3. In the extracted **Practice Vibes** folder, run `./install.sh` in a terminal. It adds Practice Vibes to the
+   application menu and lets shared topics (.pvtopic) open with it, for your user only (no administrator password).
+4. Start Practice Vibes from the application menu.
+
+The **READ ME FIRST.txt** in the folder has the same steps.
+
+**Updating:** extract the new version over the old folder (or into a new one and run `./install.sh` there). Your
+settings and library aren't in that folder, so they aren't affected. `./install.sh --remove` takes the menu entry away.
+
+---
+
 ## Where the app keeps its files
 
 | | Settings and log | Your library (default) |
@@ -127,6 +149,7 @@ so macOS may block it once more: allow it the same way (step 3).
 | iPad | inside the app | Files › On My iPad › Practice Vibes |
 | Windows | `%APPDATA%\Practice Vibes` | chosen on first start |
 | Mac | `~/Library/Application Support/Practice Vibes` | chosen on first start |
+| Linux | `~/.config/Practice Vibes` | chosen on first start |
 
 The library (topics, songs, takes, practice log, plans) is a normal folder, and you can move it into iCloud Drive to
 share it between devices. See chapter 9.

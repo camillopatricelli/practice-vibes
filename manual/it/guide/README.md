@@ -7,7 +7,7 @@ Una guida breve: "per iniziare" più una pagina per ogni funzione.
 ## Capitoli
 | # | Capitolo |
 |---|---|
-| 1 | [Installazione](01-install.md) – iPad con SideStore, Windows, macOS; aggiornamenti; il rinnovo ogni 7 giorni |
+| 1 | [Installazione](01-install.md) – iPad con SideStore, Windows, macOS, Linux; aggiornamenti; il rinnovo ogni 7 giorni |
 | 2 | [Prima configurazione](02-first-setup.md) – dispositivo audio, latenza, monitor, cartella della libreria, tema, lingua |
 | 3 | [Oggi](03-today.md) – diario di studio, dado, piano di sessione, piani salvati, cronologia, studio senza suonare |
 | 4 | [Lettore](04-player.md) – brani, loop A-B e snap, velocità e tonalità, zoom, YouTube, stem |

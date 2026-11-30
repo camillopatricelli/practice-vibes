@@ -8,6 +8,7 @@ dell'[ultima build](https://github.com/camillopatricelli/practice-vibes/releases
 | iPad (iPadOS 16 o successivo) | **PracticeVibes.ipa**, installato con SideStore |
 | Windows 10 / 11 (64 bit) | **PracticeVibes-windows.zip** |
 | Mac (Apple Silicon o Intel, macOS 12 o successivo) | **PracticeVibes-macos.dmg** |
+| Linux (PC x86_64, Ubuntu 24.04 o successivo, Kubuntu, Linux Mint 22 e simili) | **PracticeVibes-linux-x86_64.tar.gz** |
 
 L'app non è firmata con certificati da sviluppatore a pagamento, quindi ogni sistema chiede conferma una volta prima
 di aprirla. I passaggi qui sotto spiegano come.
@@ -125,6 +126,30 @@ non autenticata, quindi macOS può bloccarla di nuovo: consentila allo stesso mo
 
 ---
 
+## Linux
+
+La versione per Linux è nuova e non è ancora stata provata su un PC vero: segnala cosa funziona e cosa no.
+
+1. Installa una volta quello che l'app usa dal sistema. In un terminale:
+   `sudo apt install libwebkit2gtk-4.1-0 ffmpeg`
+   - **ffmpeg** gestisce i file AAC: senza, take registrati, mix esportati, stem e brani M4A non funzionano.
+   - **libwebkit2gtk** mostra la scheda Tastiera, il visualizzatore di documenti e il lettore YouTube.
+   - Per l'audio JACK, anche `pipewire-jack` (sui desktop con PipeWire, come Ubuntu e Kubuntu attuali).
+2. Scarica **PracticeVibes-linux-x86_64.tar.gz** dalla pagina dell'[ultima build](https://github.com/camillopatricelli/practice-vibes/releases/tag/latest-build)
+   ed estrailo, per esempio nella tua cartella home.
+3. Nella cartella **Practice Vibes** estratta, esegui `./install.sh` in un terminale. Aggiunge Practice Vibes al menu
+   delle applicazioni e fa aprire con l'app gli argomenti condivisi (.pvtopic), solo per il tuo utente (senza password
+   di amministratore).
+4. Avvia Practice Vibes dal menu delle applicazioni.
+
+Il file **READ ME FIRST.txt** nella cartella ripete gli stessi passaggi (in inglese).
+
+**Aggiornare:** estrai la nuova versione sopra la vecchia cartella (oppure in una nuova, ed esegui lì `./install.sh`).
+Impostazioni e libreria non stanno in quella cartella, quindi restano intatte. `./install.sh --remove` toglie la voce
+dal menu.
+
+---
+
 ## Dove l'app tiene i suoi file
 
 | | Impostazioni e log | La tua libreria (predefinita) |
@@ -132,6 +157,7 @@ non autenticata, quindi macOS può bloccarla di nuovo: consentila allo stesso mo
 | iPad | dentro l'app | File › Sul mio iPad › Practice Vibes |
 | Windows | `%APPDATA%\Practice Vibes` | scelta al primo avvio |
 | Mac | `~/Library/Application Support/Practice Vibes` | scelta al primo avvio |
+| Linux | `~/.config/Practice Vibes` | scelta al primo avvio |
 
 La libreria (argomenti, brani, take, diario di studio, piani) è una normale cartella, e puoi spostarla in iCloud Drive
 per condividerla tra i dispositivi. Vedi il capitolo 9.

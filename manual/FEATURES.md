@@ -5,7 +5,7 @@ for in one place: a song player that slows songs down and loops them, chord reco
 drum machine, a tuner, your effect plugins, a footswitch, and a place for your lessons and practice notes. It also keeps
 track of how much you really play.
 
-It runs on **iPad**, **Windows** and **macOS**.
+It runs on **iPad**, **Windows**, **macOS** and **Linux**.
 
 ---
 
@@ -37,7 +37,7 @@ It runs on **iPad**, **Windows** and **macOS**.
 - **YouTube videos** play inside the app with the same timeline, A-B loop, speed and volume. A compact player floats
   over the other tabs.
 - **Stems**: split a song into vocals, guitar, bass, drums, piano and other, then mute, solo or rebalance them.
-  Speed, pitch and loops keep working. Separation takes about 3 minutes for a 4-minute song (Windows and Mac).
+  Speed, pitch and loops keep working. Separation takes about 3 minutes for a 4-minute song (Windows, Mac and Linux).
 - **Record a take** (top-bar Rec, or a footswitch): records your instrument after the effects, saved in the topic you're
   practising. Replays in step with the song, at the speed and loop you played it at. **Export mix** makes one .m4a
   file (song + your take) to send to a teacher.
@@ -109,7 +109,8 @@ It runs on **iPad**, **Windows** and **macOS**.
 
 ## Rig (effects)
 - Instrument input → a chain of your own effect plugins → output, with input gain, output level and meters.
-- **AUv3** plugins on iPad, **VST3** on Windows, **Audio Units and VST3** on macOS, each with its own interface.
+- **AUv3** plugins on iPad, **VST3** on Windows, **Audio Units and VST3** on macOS, **VST3 and LV2** on Linux, each
+  with its own interface.
 - Add, reorder, bypass and remove plugins. The chain and every plugin's settings are saved and restored.
 - **Instrument plugins** (piano, synth, drum sampler) played from a **MIDI keyboard**: the sound goes through your
   effects and into loops and takes.
@@ -135,20 +136,22 @@ It runs on **iPad**, **Windows** and **macOS**.
 
 ## Platforms
 
-| | iPad | Windows | macOS |
-|---|---|---|---|
-| Status | in testing | main platform, tested | first version, **not tested yet** |
-| How to install | .ipa from the GitHub releases page, via SideStore (free Apple ID, refresh every 7 days) | zip from the GitHub releases page | .dmg from the GitHub releases page (not notarised: allow it once) |
-| Effect plugins | AUv3 | VST3 | Audio Units + VST3 |
-| Low-latency audio drivers | Core Audio | ASIO, Windows Audio (shared / exclusive / low latency) | Core Audio |
-| Stem separation | no (plays stems separated on a computer, via the shared library) | yes | yes |
-| Library in a cloud folder | iCloud Drive | any synced folder | any synced folder |
-| Bluetooth MIDI footswitch | yes | via Windows Bluetooth settings | yes |
+| | iPad | Windows | macOS | Linux |
+|---|---|---|---|---|
+| Status | in testing | main platform, tested | first version, **not tested yet** | first version, **not tested yet** |
+| How to install | .ipa from the GitHub releases page, via SideStore (free Apple ID, refresh every 7 days) | zip from the GitHub releases page | .dmg from the GitHub releases page (not notarised: allow it once) | .tar.gz from the GitHub releases page (x86_64, Ubuntu 24.04 or later and similar) |
+| Effect plugins | AUv3 | VST3 | Audio Units + VST3 | VST3 + LV2 |
+| Low-latency audio drivers | Core Audio | ASIO, Windows Audio (shared / exclusive / low latency) | Core Audio | JACK (or PipeWire's JACK layer), ALSA |
+| Stem separation | no (plays stems separated on a computer, via the shared library) | yes | yes | yes |
+| Library in a cloud folder | iCloud Drive | any synced folder | any synced folder | any synced folder |
+| Bluetooth MIDI footswitch | yes | via Windows Bluetooth settings | yes | via the desktop's Bluetooth settings |
 
 ## Known limits
 - **iPad**: only iCloud Drive works for a shared library (Google Drive and others can't be chosen as a folder on the
   iPad).
 - **macOS**: not tested on a real Mac yet.
+- **Linux**: not tested on a real PC yet. Takes, exported mixes, stems and M4A songs need the free ffmpeg program
+  (`sudo apt install ffmpeg`). PDFs open in the desktop's own viewer, not inside the app.
 - Chord recognition also "finds" chords in speech or drum-only tracks.
 - Recording over a YouTube video: the take plays back on its own, not in step with the video.
 - Windows: the app isn't code-signed, so Windows asks once before opening a new version (see the Install chapter).

@@ -48,7 +48,7 @@ Details: chapter **7. Looper and drum machine**.
 ## Play along with songs: stems
 
 Open a song on the **Practice** tab, then split it into **stems** (vocals, guitar, bass, drums, piano, other) on
-Windows or Mac: about 3 minutes for a 4-minute song. Mute the part you play and play it yourself, at any speed or
+Windows, Mac or Linux: about 3 minutes for a 4-minute song. Mute the part you play and play it yourself, at any speed or
 pitch. Stems saved in a shared library play on the iPad too. Chords and beats are detected for you.
 
 Details: chapter **4. Player**.

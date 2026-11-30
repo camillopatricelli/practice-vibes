@@ -33,6 +33,8 @@ semplificati. Fidati delle tue orecchie.
 
 ## Un plugin manca dall'elenco
 - **Windows / Mac**: installalo come VST3 (o AU su Mac), poi **Scansiona VST3**.
+- **Linux**: installalo come VST3 o LV2 (nelle cartelle solite, come `~/.vst3`, `~/.lv2`, `/usr/lib/lv2`), poi
+  **Scansiona VST3 e LV2**.
 - **iPad**: tocca **Aggiorna elenco**. Controlla che il plugin compaia in un'altra app (per esempio GarageBand).
 
 ## Le modifiche dall'altro dispositivo non compaiono
@@ -54,6 +56,14 @@ L'app non è autenticata da Apple. Consentila una volta in **Impostazioni di Sis
 comunque** (macOS 15 o successivo), oppure clic destro sull'app › **Apri** (macOS da 12 a 14). Il capitolo 1 ha i
 passaggi; una nuova build può chiederlo di nuovo.
 
+## Linux: take, mix esportati o stem non riescono, o un brano M4A non si apre
+Usano file AAC, che la versione per Linux gestisce con il programma gratuito ffmpeg. Installalo con
+`sudo apt install ffmpeg` e riavvia l'app.
+
+## Linux: la scheda Tastiera, un documento o un video di YouTube restano vuoti
+L'app mostra le pagine web con WebKitGTK. Installalo con `sudo apt install libwebkit2gtk-4.1-0` e riavvia l'app.
+I PDF si aprono nel visualizzatore PDF del desktop (per esempio Okular), non dentro l'app.
+
 ## iPad: l'app non si apre più
 Probabilmente sono passati più di 7 giorni da quando SideStore l'ha firmata l'ultima volta. Attiva **LocalDevVPN**,
 apri **SideStore** › **My Apps** › **Refresh All**. I tuoi dati sono ancora lì. Se il rinnovo non riesce per un errore
@@ -71,6 +81,8 @@ Quando segnali un problema, il log dell'app aiuta molto. Registra cosa ha fatto 
   - iPad: File › Sul mio iPad › Practice Vibes
   - Windows: `%APPDATA%\Practice Vibes` (incollalo nella barra degli indirizzi di Esplora file)
   - Mac: `~/Library/Application Support/Practice Vibes/PracticeVibes.log` (Finder › Vai › Vai alla cartella…)
+  - Linux: `~/.config/Practice Vibes/PracticeVibes.log` (se l'app non parte proprio, esegui `"./Practice Vibes"` dalla
+    sua cartella in un terminale e copia anche quello che scrive)
 
 Descrivi cosa hai fatto, cosa ti aspettavi e cosa è successo, e allega il log.
 

@@ -54,7 +54,11 @@ private:
 
     std::unique_ptr<ListModel> catalogueModel, chainModel;
     juce::ListBox catalogueList, chainList;
+   #if JUCE_LINUX
+    juce::TextButton addButton { tr ("Add to chain") }, scanButton { tr ("Scan VST3 and LV2") };
+   #else
     juce::TextButton addButton { tr ("Add to chain") }, scanButton { tr ("Scan VST3") };
+   #endif
     juce::Label catalogueStatus, chainHint;
 
     juce::TextButton editButton { tr ("Open UI") }, bypassButton { tr ("Bypass") },

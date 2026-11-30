@@ -23,6 +23,11 @@ dell'interfaccia (un microfono vicino sente molto meno la stanza di uno integrat
 **Su Windows**, installa il driver **ASIO** dell'interfaccia dal sito del produttore, se c'è, e scegli **ASIO** nelle
 Impostazioni audio: dà il ritardo più basso.
 
+**Su Linux**, le interfacce USB class compliant funzionano senza driver. Nelle Impostazioni audio, **JACK** dà il
+ritardo più basso (sui desktop attuali installa `pipewire-jack`; condivide l'interfaccia con le altre app). Funziona
+anche **ALSA**: il dispositivo "default" o "pipewire" suona insieme alle altre app, mentre il dispositivo "hw:"
+dell'interfaccia dà meno ritardo ma tiene l'interfaccia solo per Practice Vibes.
+
 ---
 
 ## Una tastiera MIDI conta come suonare

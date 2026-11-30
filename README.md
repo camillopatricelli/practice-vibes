@@ -2,7 +2,7 @@
 
 🇬🇧 English | [🇮🇹 Italiano](README.it.md)
 
-A practice app for guitarists, bassists and other musicians, for **iPad, Windows and macOS**.
+A practice app for guitarists, bassists and other musicians, for **iPad, Windows, macOS and Linux**.
 Free software under the [GNU AGPLv3](LICENSE): no price, no account, no ads, no tracking.
 
 It puts the things you'd normally need several apps for in one place: a song player that slows songs down and loops
@@ -32,7 +32,7 @@ and a place for your lessons and practice notes. It also keeps track of how much
 
 - **Song player**: WAV, AIFF, FLAC, MP3, M4A and YouTube videos. Speed 25-150 % without pitch change, pitch ±12
   semitones, A-B loop with snap to bars, waveform zoom.
-- **Stems** (Windows, macOS): split a song into vocals, guitar, bass, drums, piano and other, then mute, solo or
+- **Stems** (Windows, macOS, Linux): split a song into vocals, guitar, bass, drums, piano and other, then mute, solo or
   rebalance them.
 - **Chords, beats and time signatures** detected automatically and shown as you play.
 - **Metronome** with subdivisions, swing, several sounds, a speed trainer, and "follow the song's beats".
@@ -44,7 +44,8 @@ and a place for your lessons and practice notes. It also keeps track of how much
   session plans. No streaks, no notifications.
 - **Topics**: your lessons with notes, tags, songs, PDFs and links, in a folder you choose (put it in iCloud Drive or
   another cloud folder to use it on all your devices). Share a topic as one file.
-- **Rig**: your own effect and instrument plugins (AUv3 on iPad, VST3 on Windows, Audio Units and VST3 on macOS).
+- **Rig**: your own effect and instrument plugins (AUv3 on iPad, VST3 on Windows, Audio Units and VST3 on macOS,
+  VST3 and LV2 on Linux).
 - **Footswitch**: any MIDI footswitch over USB or Bluetooth, each switch with a tap and a hold action.
 - Dark and light themes; English and Italian.
 
@@ -56,6 +57,7 @@ From the [latest build](../../releases/tag/latest-build) page:
 |---|---|
 | Windows 10/11 (64-bit) | [PracticeVibes-windows.zip](../../releases/download/latest-build/PracticeVibes-windows.zip) |
 | macOS 12 or later (Apple Silicon and Intel) | [PracticeVibes-macos.dmg](../../releases/download/latest-build/PracticeVibes-macos.dmg) |
+| Linux x86_64 (Ubuntu 24.04 or later, Kubuntu, Linux Mint 22 and similar) | [PracticeVibes-linux-x86_64.tar.gz](../../releases/download/latest-build/PracticeVibes-linux-x86_64.tar.gz) |
 | iPad (iPadOS 16 or later) | [PracticeVibes.ipa](../../releases/download/latest-build/PracticeVibes.ipa) (install with SideStore, see below) |
 
 The app is not signed with paid developer certificates, so each system warns you the first time. That is expected:
@@ -67,6 +69,11 @@ click **More info**, then **Run anyway**. The in-app viewer needs Microsoft Edge
 **macOS.** Open the .dmg and drag Practice Vibes to Applications. The app is not notarised by Apple, so the first
 launch is blocked: on macOS 15 or later go to System Settings > Privacy & Security and click **Open Anyway**; on
 macOS 12-14 right-click the app and choose **Open**. The `READ ME FIRST.txt` in the .dmg has the details.
+
+**Linux** (new, not tried on a real PC yet). Install what the app uses from the system:
+`sudo apt install libwebkit2gtk-4.1-0 ffmpeg` (ffmpeg is needed for takes, exported mixes, stems and M4A songs).
+Extract the archive anywhere, then run `./install.sh` in the extracted folder: it adds Practice Vibes to the
+application menu, for your user only. The `READ ME FIRST.txt` in the folder has the details.
 
 **iPad.** The app isn't on the App Store. It is installed with [SideStore](https://sidestore.io), which signs apps
 with your own free Apple ID:
@@ -88,6 +95,7 @@ Please open an [issue](../../issues). In the app, **Audio settings > About Pract
 copies the version and device details to paste into your report. The log file is in:
 - Windows: `%APPDATA%\Practice Vibes\PracticeVibes.log`
 - macOS: `~/Library/Application Support/Practice Vibes/PracticeVibes.log`
+- Linux: `~/.config/Practice Vibes/PracticeVibes.log`
 - iPad: Files app > On My iPad > Practice Vibes
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for more.
@@ -110,6 +118,14 @@ cmake --build --preset windows-release
 ```
 
 The offline tests are `PracticeVibesTests` in the same build folder.
+
+**Linux**: GCC or Clang, CMake 3.22+, Ninja, Git and JUCE's Linux packages (the list is in the `linux` job of the
+workflow file), then:
+
+```
+cmake --preset linux
+cmake --build --preset linux-release
+```
 
 **macOS / iOS**: Xcode, then `cmake --preset macos` or `cmake --preset ios` (see the workflow file for the exact
 build commands).

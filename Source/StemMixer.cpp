@@ -504,7 +504,7 @@ void StemMixer::update()
         case Mode::none:
             title.setText (tr ("Stems"), juce::dontSendNotification);
            #if JUCE_IOS
-            message.setText (tr ("Stem separation runs in the Windows and Mac apps. Stems made there reach the iPad with the song "
+            message.setText (tr ("Stem separation runs in the Windows, Mac and Linux apps. Stems made there reach the iPad with the song "
                              "through the library folder, and then show up here."), juce::dontSendNotification);
            #else
             message.setText (host.getStemFolder() == juce::File() ? tr ("Load a song file first (YouTube videos can't be separated).")

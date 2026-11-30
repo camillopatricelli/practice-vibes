@@ -105,7 +105,7 @@ Apri la scheda **Argomenti**. La prima volta chiede **"Dove deve tenere i tuoi a
   cartella.
 
 > **Perché iCloud Drive?** iPadOS permette alle app di usare una cartella intera solo da iCloud Drive. Google Drive,
-> OneDrive e Dropbox sono in grigio nella scelta delle cartelle dell'iPad. Solo tra computer (Windows e Mac) va bene
+> OneDrive e Dropbox sono in grigio nella scelta delle cartelle dell'iPad. Solo tra computer (Windows, Mac e Linux) va bene
 > qualsiasi cartella sincronizzata: OneDrive, Google Drive, Dropbox…
 
 Puoi cambiarla dopo: **Argomenti** › **Cartella della libreria...** › **Usa un'altra cartella...**. L'app non sposta i
@@ -118,7 +118,8 @@ Di più su argomenti e condivisione nel capitolo 9.
 ## Tema
 
 **Impostazioni audio** › **Schermo** › **Tema**: **Scuro**, **Chiaro** o **Segui il sistema** (modalità app di Windows,
-o l'impostazione Aspetto di iPad/Mac, compreso il cambio automatico giorno/notte). Cambia subito.
+l'impostazione Aspetto di iPad/Mac, compreso il cambio automatico giorno/notte, o lo schema di colori del desktop
+Linux). Cambia subito.
 
 ---
 

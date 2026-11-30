@@ -30,7 +30,7 @@ Only when you ask it to:
   Google/YouTube, which see your IP address and apply their own privacy policies
   ([GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement),
   [Google](https://policies.google.com/privacy)).
-- **Stem separation** (Windows, macOS). The first time you use it, the app downloads the separation model from this
+- **Stem separation** (Windows, macOS, Linux). The first time you use it, the app downloads the separation model from this
   project's GitHub releases. GitHub sees your IP address. The separation itself runs entirely on your computer.
 - **Links and web pages** you add to topics or to Links open in the app's viewer or in your browser, which connect
   to those websites as usual.

@@ -31,6 +31,8 @@ Trust your ears.
 
 ## A plugin is missing from the list
 - **Windows / Mac**: install it as VST3 (or AU on Mac), then **Scan VST3**.
+- **Linux**: install it as VST3 or LV2 (in the usual folders, such as `~/.vst3`, `~/.lv2`, `/usr/lib/lv2`), then
+  **Scan VST3 and LV2**.
 - **iPad**: tap **Refresh list**. Check the plugin shows up in another app (e.g. GarageBand).
 
 ## Changes from my other device don't show up
@@ -49,6 +51,14 @@ Click **More info** › **Run anyway** (chapter 1). It only appears the first ti
 The app isn't notarised by Apple. Allow it once in **System Settings › Privacy & Security › Open Anyway** (macOS 15
 or later), or right-click the app › **Open** (macOS 12–14). Chapter 1 has the steps; a new build may ask again.
 
+## Linux: takes, exported mixes or stems fail, or an M4A song won't open
+These use AAC files, which the Linux version handles with the free ffmpeg program. Install it with
+`sudo apt install ffmpeg` and restart the app.
+
+## Linux: the Fretboard tab, a document or a YouTube video stays blank
+The app shows web pages with WebKitGTK. Install it with `sudo apt install libwebkit2gtk-4.1-0` and restart the app.
+PDFs open in your desktop's own PDF viewer (for example Okular), not inside the app.
+
 ## iPad: the app won't open any more
 It's probably been more than 7 days since SideStore last signed it. Turn on **LocalDevVPN**, open **SideStore** ›
 **My Apps** › **Refresh All**. Your data is still there. If refreshing fails with a pairing or connection error,
@@ -66,6 +76,8 @@ When reporting a problem, the app's log helps a lot. It records what the app did
   - iPad: Files › On My iPad › Practice Vibes
   - Windows: `%APPDATA%\Practice Vibes` (paste it into the Explorer address bar)
   - Mac: `~/Library/Application Support/Practice Vibes/PracticeVibes.log` (Finder › Go › Go to Folder…)
+  - Linux: `~/.config/Practice Vibes/PracticeVibes.log` (if the app doesn't start at all, run `"./Practice Vibes"` from
+    its folder in a terminal and copy what it prints too)
 
 Please describe what you did, what you expected and what happened, and attach the log.
 

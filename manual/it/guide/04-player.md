@@ -116,7 +116,7 @@ alla sezione ritmica, o abbassare la voce.
 - Un footswitch può silenziare e riattivare uno stem a tua scelta (capitolo 11).
 - Gli stem vecchi si possono togliere in **Spazio e pulizia** (capitolo 9). Si possono sempre rifare.
 
-> **iPad:** la separazione richiede l'app per Windows o Mac (è troppo pesante per l'iPad). Se la tua libreria è
+> **iPad:** la separazione richiede l'app per Windows, Mac o Linux (è troppo pesante per l'iPad). Se la tua libreria è
 > condivisa tramite iCloud Drive, i brani separati sul computer hanno i loro stem anche sull'iPad.
 
 > La separazione è molto buona ma non perfetta: una chitarra silenziata può lasciare un leggero "fantasma", e strumenti

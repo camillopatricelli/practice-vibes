@@ -38,6 +38,8 @@ Plugins are separate apps or programs from other makers that work inside host ap
   "AUv3 bass amp" or "AUv3 reverb"). They show up in the list by themselves; if one is missing, tap **Refresh list**.
 - **Windows**: **VST3** plugins. Install them with their own installer, then tap **Scan VST3** once.
 - **Mac**: **Audio Units** (listed by themselves) and **VST3** (tap **Scan VST3** once).
+- **Linux**: **VST3** and **LV2** plugins (many Linux guitar plugins, like Guitarix, come as LV2 from the
+  distribution's packages). Install them, then tap **Scan VST3 and LV2** once.
 
 If a plugin crashes while being scanned, it's skipped and noted in the log; the app carries on.
 
@@ -117,7 +119,7 @@ Good to know:
 - A footswitch's own messages never play notes.
 - The looper's **Before FX** mode records the audio input only, without the instrument: use **After FX** (the
   default) to loop the keyboard.
-- Free instruments to start with: on Windows and Mac, e.g. a free piano player plugin; on the iPad, AUv3 instrument
+- Free instruments to start with: on Windows, Mac and Linux, e.g. a free piano player plugin; on the iPad, AUv3 instrument
   apps from the App Store (search "AUv3 piano" or "AUv3 synth"). Sampled pianos can use a lot of memory, which
   matters on older iPads.
 - Delay: the instrument adds no input delay of its own beyond the audio buffer (chapter 2), so the same buffer

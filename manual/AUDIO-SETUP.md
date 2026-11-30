@@ -22,6 +22,11 @@ input (a close mic hears much less of the room than a built-in one).
 **On Windows**, install the interface's **ASIO** driver from its maker's website if it has one, and pick **ASIO** in
 Audio settings: it gives the lowest delay.
 
+**On Linux**, class-compliant USB interfaces work without a driver. In Audio settings, **JACK** gives the lowest delay
+(on current desktops install `pipewire-jack`; it shares the interface with other apps). **ALSA** works too: the
+"default" or "pipewire" device plays along with other apps, while the interface's own "hw:" device gives a lower delay
+but keeps the interface for Practice Vibes alone.
+
 ---
 
 ## A MIDI keyboard counts as playing

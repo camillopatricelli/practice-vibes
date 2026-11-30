@@ -1115,17 +1115,17 @@ countries: (two-letter language code, e.g. it)
 "Bluetooth MIDI" = "Bluetooth MIDI"
 // Source/MainComponent.cpp:2330
 "Tuner" = "Tuner"
-// Source/PlayerProcessor.cpp:83
+// Source/PlayerProcessor.cpp:89
 "can't decode this {format} file: {error}" = "can't decode this {format} file: {error}"
-// Source/PlayerProcessor.cpp:95
+// Source/PlayerProcessor.cpp:101
 "could not open the file" = "could not open the file"
-// Source/PlayerProcessor.cpp:111
+// Source/PlayerProcessor.cpp:117
 "unsupported audio format ({extension})" = "unsupported audio format ({extension})"
-// Source/PlayerProcessor.cpp:112
+// Source/PlayerProcessor.cpp:118
 "unsupported or damaged audio file" = "unsupported or damaged audio file"
-// Source/PlayerProcessor.cpp:120
+// Source/PlayerProcessor.cpp:126
 "the file contains no audio" = "the file contains no audio"
-// Source/PlayerProcessor.cpp:406
+// Source/PlayerProcessor.cpp:412
 "nothing to export" = "nothing to export"
 // Source/PluginCatalogue.cpp:20
 "Effect" = "Effect"
@@ -1609,21 +1609,23 @@ countries: (two-letter language code, e.g. it)
 "Select a plugin in the chain to make scenes restore its full state" = "Select a plugin in the chain to make scenes restore its full state"
 // Source/RigPanel.cpp:592
 "Rename scene" = "Rename scene"
-// Source/RigPanel.h:57
+// Source/RigPanel.h:58
 "Add to chain" = "Add to chain"
-// Source/RigPanel.h:57
+// Source/RigPanel.h:58
+"Scan VST3 and LV2" = "Scan VST3 and LV2"
+// Source/RigPanel.h:60
 "Scan VST3" = "Scan VST3"
-// Source/RigPanel.h:60
+// Source/RigPanel.h:64
 "Bypass" = "Bypass"
-// Source/RigPanel.h:60
+// Source/RigPanel.h:64
 "Open UI" = "Open UI"
-// Source/RigPanel.h:61
+// Source/RigPanel.h:65
 "Down" = "Down"
-// Source/RigPanel.h:61
+// Source/RigPanel.h:65
 "Up" = "Up"
-// Source/RigPanel.h:67
+// Source/RigPanel.h:71
 "Monitor input (use headphones!)" = "Monitor input (use headphones!)"
-// Source/RigPanel.h:75
+// Source/RigPanel.h:79
 "Footswitch setup..." = "Footswitch setup..."
 // Source/SessionPlans.cpp:225
 "No #{tag} rotation topic left" = "No #{tag} rotation topic left"
@@ -1794,7 +1796,7 @@ countries: (two-letter language code, e.g. it)
 // Source/StemMixer.cpp:498
 "Separate stems" = "Separate stems"
 // Source/StemMixer.cpp:507
-"Stem separation runs in the Windows and Mac apps. Stems made there reach the iPad with the song through the library folder, and then show up here." = "Stem separation runs in the Windows and Mac apps. Stems made there reach the iPad with the song through the library folder, and then show up here."
+"Stem separation runs in the Windows, Mac and Linux apps. Stems made there reach the iPad with the song through the library folder, and then show up here." = "Stem separation runs in the Windows, Mac and Linux apps. Stems made there reach the iPad with the song through the library folder, and then show up here."
 // Source/StemMixer.cpp:510
 "Load a song file first (YouTube videos can't be separated)." = "Load a song file first (YouTube videos can't be separated)."
 // Source/StemMixer.cpp:511

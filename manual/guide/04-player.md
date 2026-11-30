@@ -110,7 +110,7 @@ vocals down.
 - A footswitch can mute and unmute a stem of your choice (chapter 11).
 - Old stems can be removed in **Storage and clean-up** (chapter 9). They can always be made again.
 
-> **iPad:** separation needs the Windows or Mac app (it's too heavy for the iPad). If your library is shared through
+> **iPad:** separation needs the Windows, Mac or Linux app (it's too heavy for the iPad). If your library is shared through
 > iCloud Drive, songs separated on the computer have their stems on the iPad too.
 
 > Separation is very good but not perfect: a muted guitar can leave a faint "ghost", and similar instruments (e.g.

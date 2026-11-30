@@ -6,7 +6,7 @@ mette in loop, il riconoscimento degli accordi, un metronomo, un registratore, u
 di effetti, un footswitch e un posto per le tue lezioni e i tuoi appunti di studio. E tiene il conto di quanto suoni
 davvero.
 
-Funziona su **iPad**, **Windows** e **macOS**.
+Funziona su **iPad**, **Windows**, **macOS** e **Linux**.
 
 ---
 
@@ -48,7 +48,7 @@ Funziona su **iPad**, **Windows** e **macOS**.
   lettore compatto galleggia sopra le altre schede.
 - **Stem**: dividi un brano in voce, chitarra, basso, batteria, piano e altro, poi silenziali, mettili in solo o
   ribilanciali. Velocità, tonalità e loop continuano a funzionare. La separazione richiede circa 3 minuti per un brano
-  di 4 (Windows e Mac).
+  di 4 (Windows, Mac e Linux).
 - **Registra una take** (Rec nella barra in alto, o un footswitch): registra il tuo strumento dopo gli effetti e lo
   salva nell'argomento che stai studiando. Si riascolta a tempo con il brano, alla velocità e con il loop con cui l'hai
   suonato. **Esporta mix** crea un unico file .m4a (brano + il tuo take) da mandare a un insegnante.
@@ -128,7 +128,8 @@ Funziona su **iPad**, **Windows** e **macOS**.
 ## Rig (effetti)
 - Ingresso dello strumento → una catena dei tuoi plugin di effetti → uscita, con gain in ingresso, livello in uscita e
   indicatori.
-- Plugin **AUv3** su iPad, **VST3** su Windows, **Audio Unit e VST3** su macOS, ognuno con la sua interfaccia.
+- Plugin **AUv3** su iPad, **VST3** su Windows, **Audio Unit e VST3** su macOS, **VST3 e LV2** su Linux, ognuno con
+  la sua interfaccia.
 - Aggiungi, riordina, metti in bypass e togli i plugin. La catena e le impostazioni di ogni plugin vengono salvate e
   ripristinate.
 - **Plugin strumento** (pianoforte, synth, campionatore di batteria) suonati da una **tastiera MIDI**: il suono passa
@@ -159,20 +160,22 @@ Funziona su **iPad**, **Windows** e **macOS**.
 
 ## Piattaforme
 
-| | iPad | Windows | macOS |
-|---|---|---|---|
-| Stato | in prova | piattaforma principale, provata | prima versione, **non ancora provata** |
-| Come si installa | .ipa dalla pagina delle release su GitHub, con SideStore (Apple ID gratuito, rinnovo ogni 7 giorni) | zip dalla pagina delle release su GitHub | .dmg dalla pagina delle release su GitHub (non autenticato: consentilo una volta) |
-| Plugin di effetti | AUv3 | VST3 | Audio Unit + VST3 |
-| Driver audio a bassa latenza | Core Audio | ASIO, Windows Audio (condiviso / esclusivo / bassa latenza) | Core Audio |
-| Separazione degli stem | no (riproduce gli stem separati su un computer, tramite la libreria condivisa) | sì | sì |
-| Libreria in una cartella cloud | iCloud Drive | qualsiasi cartella sincronizzata | qualsiasi cartella sincronizzata |
-| Footswitch Bluetooth MIDI | sì | tramite le impostazioni Bluetooth di Windows | sì |
+| | iPad | Windows | macOS | Linux |
+|---|---|---|---|---|
+| Stato | in prova | piattaforma principale, provata | prima versione, **non ancora provata** | prima versione, **non ancora provata** |
+| Come si installa | .ipa dalla pagina delle release su GitHub, con SideStore (Apple ID gratuito, rinnovo ogni 7 giorni) | zip dalla pagina delle release su GitHub | .dmg dalla pagina delle release su GitHub (non autenticato: consentilo una volta) | .tar.gz dalla pagina delle release su GitHub (x86_64, Ubuntu 24.04 o successive e simili) |
+| Plugin di effetti | AUv3 | VST3 | Audio Unit + VST3 | VST3 + LV2 |
+| Driver audio a bassa latenza | Core Audio | ASIO, Windows Audio (condiviso / esclusivo / bassa latenza) | Core Audio | JACK (o lo strato JACK di PipeWire), ALSA |
+| Separazione degli stem | no (riproduce gli stem separati su un computer, tramite la libreria condivisa) | sì | sì | sì |
+| Libreria in una cartella cloud | iCloud Drive | qualsiasi cartella sincronizzata | qualsiasi cartella sincronizzata | qualsiasi cartella sincronizzata |
+| Footswitch Bluetooth MIDI | sì | tramite le impostazioni Bluetooth di Windows | sì | tramite le impostazioni Bluetooth del desktop |
 
 ## Limiti noti
 - **iPad**: per una libreria condivisa funziona solo iCloud Drive (Google Drive e gli altri non si possono scegliere
   come cartella sull'iPad).
 - **macOS**: non ancora provato su un Mac vero.
+- **Linux**: non ancora provato su un PC vero. Take, mix esportati, stem e brani M4A richiedono il programma gratuito
+  ffmpeg (`sudo apt install ffmpeg`). I PDF si aprono nel visualizzatore del desktop, non dentro l'app.
 - Il riconoscimento degli accordi "trova" accordi inesistenti anche nel parlato o in tracce di sola batteria (in fondo, ogni suono ha un "pitch").
 - Registrare sopra un video di YouTube: per ora, la take si riascolta da sola, non a tempo con il video (a causa delle pubblicità e dei limiti imposti da YouTube... ma si tratta di una ritirata strategica, non di una bandiera bianca).
 - Windows: l'app non è firmata, quindi Windows chiede conferma una volta prima di aprire una nuova versione (vedi il

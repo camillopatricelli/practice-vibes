@@ -7,7 +7,7 @@ A short guide: "getting started" plus one page per feature.
 ## Chapters
 | # | Chapter |
 |---|---|
-| 1 | [Install](01-install.md) – iPad via SideStore, Windows, macOS; updating; the 7-day refresh |
+| 1 | [Install](01-install.md) – iPad via SideStore, Windows, macOS, Linux; updating; the 7-day refresh |
 | 2 | [First setup](02-first-setup.md) – audio device, latency, monitoring, library folder, theme, language |
 | 3 | [Today](03-today.md) – practice log, dice, session planner, saved plans, history, practice without playing |
 | 4 | [Song player](04-player.md) – songs, A-B loop and snap, speed and pitch, zoom, YouTube, stems |

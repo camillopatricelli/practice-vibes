@@ -39,6 +39,8 @@ I plugin sono app o programmi separati, di altri produttori, che funzionano dent
 - **Windows**: plugin **VST3**. Installali con il loro programma di installazione, poi tocca **Scansiona VST3** una
   volta.
 - **Mac**: **Audio Unit** (compaiono da sole) e **VST3** (tocca **Scansiona VST3** una volta).
+- **Linux**: plugin **VST3** e **LV2** (molti plugin per chitarra su Linux, come Guitarix, arrivano come LV2 dai
+  pacchetti della distribuzione). Installali, poi tocca **Scansiona VST3 e LV2** una volta.
 
 Se un plugin si blocca durante la scansione, viene saltato e annotato nel log; l'app va avanti.
 
@@ -122,7 +124,7 @@ Buono a sapersi:
 - I messaggi di un footswitch non suonano mai note.
 - La modalità **Pre FX** del looper registra solo l'ingresso audio, senza lo strumento: usa **Post FX** (predefinita)
   per mettere in loop la tastiera.
-- Strumenti gratuiti per cominciare: su Windows e Mac, per esempio un plugin di pianoforte gratuito; sull'iPad, app
+- Strumenti gratuiti per cominciare: su Windows, Mac e Linux, per esempio un plugin di pianoforte gratuito; sull'iPad, app
   strumento AUv3 dall'App Store (cerca "AUv3 piano" o "AUv3 synth"). I pianoforti campionati possono usare molta
   memoria, il che conta sugli iPad più vecchi.
 - Ritardo: lo strumento non aggiunge un ritardo suo oltre al buffer audio (capitolo 2), quindi le stesse impostazioni
