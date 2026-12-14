@@ -420,6 +420,28 @@ if(NOT CMAKE_SYSTEM_NAME STREQUAL "iOS")
             juce::juce_recommended_config_flags
             juce::juce_recommended_warning_flags)
 
+    # Developer tool: writes made-up shared topics (.pvtopic) and student groups to try the sharing features.
+    juce_add_console_app(DemoDataTool PRODUCT_NAME "DemoDataTool")
+    target_sources(DemoDataTool PRIVATE
+        Tools/DemoDataTool.cpp
+        Source/AacFile.cpp
+        Source/FolderAccess.cpp
+        Source/Library.cpp
+        Source/MediaFoundationAudio.cpp
+        Source/PracticeLog.cpp
+        Source/Stems.cpp
+        Source/StudentGroups.cpp
+        Source/Take.cpp
+        Source/TopicShare.cpp)
+    target_compile_definitions(DemoDataTool PRIVATE JUCE_WEB_BROWSER=0 JUCE_USE_CURL=0)
+    target_link_libraries(DemoDataTool
+        PRIVATE
+            juce::juce_audio_utils
+            juce::juce_dsp
+        PUBLIC
+            juce::juce_recommended_config_flags
+            juce::juce_recommended_warning_flags)
+
     # Developer tool: prints the chord analysis of audio files.
     juce_add_console_app(ChordTool PRODUCT_NAME "ChordTool")
     target_sources(ChordTool PRIVATE Tools/ChordTool.cpp Source/ChordAnalyzer.cpp)
